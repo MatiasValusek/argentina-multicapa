@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Línea de tiempo multicapa de la historia argentina: política, economía, sociedad y derechos, y actores, en paralelo." />
+    <title>Argentina multicapa · Línea de tiempo</title>
+  </head>
+  <body>
+    <header class="cabecera">
+      <div>
+        <h1>Argentina multicapa</h1>
+        <p class="bajada">Los procesos que hicieron al país, en paralelo. Prototipo: 1930–1955.</p>
+      </div>
+      <div class="controles">
+        <div id="capas" class="grupo" role="group" aria-label="Capas visibles"></div>
+        <div class="grupo" role="group" aria-label="Zoom">
+          <button id="zoom-menos" aria-label="Alejar">−</button>
+          <button id="zoom-reset">Ver todo</button>
+          <button id="zoom-mas" aria-label="Acercar">+</button>
+        </div>
+      </div>
+    </header>
+    <main class="principal">
+      <section class="linea" aria-label="Línea de tiempo">
+        <svg id="linea" role="img" aria-label="Línea de tiempo multicapa"></svg>
+        <p class="ayuda">Rueda del mouse o pellizco para hacer zoom · arrastrá para moverte · tocá un punto para abrir su ficha</p>
+      </section>
+      <aside id="ficha" class="ficha" aria-live="polite"></aside>
+    </main>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>

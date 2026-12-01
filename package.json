@@ -1,0 +1,17 @@
+{
+  "name": "argentina-multicapa",
+  "version": "1.0.0",
+  "description": "Línea de tiempo multicapa de la historia argentina",
+  "scripts": {
+    "dev": "vite",
+    "build": "npm run validar && tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "validar": "node scripts/validar.mjs"
+  },
+  "devDependencies": {
+    "typescript": "^7.0.2",
+    "vite": "^8.4.0"
+  },
+  "private": true,
+  "type": "module"
+}
