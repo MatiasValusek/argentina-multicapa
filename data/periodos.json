@@ -1,0 +1,11 @@
+[
+  { "capa": "politica", "inicio": "1930-09-06", "fin": "1932-02-20", "nombre": "Dictadura de Uriburu" },
+  { "capa": "politica", "inicio": "1932-02-20", "fin": "1943-06-04", "nombre": "Restauración conservadora" },
+  { "capa": "politica", "inicio": "1943-06-04", "fin": "1946-06-04", "nombre": "Gobierno militar" },
+  { "capa": "politica", "inicio": "1946-06-04", "fin": "1955-09-16", "nombre": "Peronismo" },
+  { "capa": "economia", "inicio": "1930", "fin": "1939-09", "nombre": "Crisis e intervención estatal" },
+  { "capa": "economia", "inicio": "1939-09", "fin": "1946", "nombre": "Guerra y sustitución de importaciones" },
+  { "capa": "economia", "inicio": "1946", "fin": "1949-06", "nombre": "Redistribución y estatización" },
+  { "capa": "economia", "inicio": "1949-06", "fin": "1955-12", "nombre": "Crisis y ajuste" },
+  { "capa": "sociedad", "inicio": "1935", "fin": "1955-12", "nombre": "Migraciones internas del interior a las ciudades" }
+]
