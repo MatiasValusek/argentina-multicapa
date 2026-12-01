@@ -1,0 +1,115 @@
+[
+  {
+    "id": "cgt-1930",
+    "capa": "sociedad",
+    "fecha": "1930-09",
+    "titulo": "Nace la CGT",
+    "resumen": "Se unifican centrales sindicales días después del golpe.",
+    "cruces": ["golpe-1930", "secretaria-trabajo"],
+    "debates": [
+      "Su relación con el Estado antes y después de 1943 es clave para entender el peronismo."
+    ],
+    "fuentes": [],
+    "etiquetas": ["movimiento obrero", "sindicatos"],
+    "estado": "borrador"
+  },
+  {
+    "id": "secretaria-trabajo",
+    "capa": "sociedad",
+    "fecha": "1943-11",
+    "titulo": "Secretaría de Trabajo y Previsión",
+    "resumen": "Perón la dirige y la convierte en la base de su alianza con los sindicatos: convenios colectivos, tribunales del trabajo y jubilaciones.",
+    "cruces": ["17-octubre-1945", "peron"],
+    "debates": [
+      "¿Reconocimiento de derechos o cooptación del movimiento obrero? Probablemente las dos cosas."
+    ],
+    "fuentes": [],
+    "etiquetas": ["derechos laborales", "sindicatos"],
+    "estado": "borrador"
+  },
+  {
+    "id": "estatuto-peon",
+    "capa": "sociedad",
+    "fecha": "1944-10",
+    "titulo": "Estatuto del Peón",
+    "resumen": "Fija salario mínimo, descanso y condiciones de trabajo para los trabajadores rurales.",
+    "cruces": ["secretaria-trabajo"],
+    "debates": [
+      "Fue resistido por la Sociedad Rural y derogado en 1980, durante la última dictadura."
+    ],
+    "fuentes": [],
+    "etiquetas": ["derechos laborales", "mundo rural"],
+    "estado": "borrador"
+  },
+  {
+    "id": "voto-femenino",
+    "capa": "sociedad",
+    "fecha": "1947-09-23",
+    "titulo": "Voto femenino",
+    "resumen": "La Ley 13.010 consagra el sufragio de las mujeres.",
+    "cruces": ["eva-peron", "votantes-1951"],
+    "debates": [
+      "¿Conquista de décadas de lucha sufragista (Julieta Lanteri, Alicia Moreau de Justo) o concesión del peronismo?",
+      "San Juan ya lo había reconocido en el ámbito provincial en 1927."
+    ],
+    "fuentes": [],
+    "etiquetas": ["derechos políticos", "mujeres"],
+    "estado": "borrador"
+  },
+  {
+    "id": "rincon-bomba",
+    "capa": "sociedad",
+    "fecha": "1947-10",
+    "titulo": "Masacre de Rincón Bomba",
+    "resumen": "Gendarmería mata a cientos de pilagás en Formosa. En 2019 la justicia federal la declaró crimen de lesa humanidad.",
+    "cruces": ["voto-femenino"],
+    "debates": [
+      "Casi ausente de los relatos tradicionales, contrasta con el discurso de justicia social del mismo gobierno."
+    ],
+    "fuentes": [],
+    "etiquetas": ["pueblos originarios", "violencia estatal"],
+    "estado": "borrador"
+  },
+  {
+    "id": "gratuidad-universitaria",
+    "capa": "sociedad",
+    "fecha": "1949-11-22",
+    "titulo": "Gratuidad universitaria",
+    "resumen": "Un decreto suprime los aranceles universitarios.",
+    "cruces": ["constitucion-1949"],
+    "debates": [
+      "Amplió el acceso a la universidad en paralelo a la intervención política de las casas de estudio."
+    ],
+    "fuentes": [],
+    "etiquetas": ["educación"],
+    "estado": "borrador"
+  },
+  {
+    "id": "votantes-1951",
+    "capa": "sociedad",
+    "fecha": "1951-11-11",
+    "titulo": "Primeras votantes nacionales",
+    "resumen": "Las mujeres votan por primera vez en elecciones nacionales y son electas legisladoras.",
+    "cruces": ["voto-femenino", "eva-peron"],
+    "debates": [
+      "El mismo año se expropia el diario La Prensa y hay presos políticos: ampliación de derechos y restricción de libertades conviven."
+    ],
+    "fuentes": [],
+    "etiquetas": ["derechos políticos", "mujeres", "libertad de prensa"],
+    "estado": "borrador"
+  },
+  {
+    "id": "divorcio-1954",
+    "capa": "sociedad",
+    "fecha": "1954-12",
+    "titulo": "Ley de divorcio",
+    "resumen": "Se habilita el divorcio vincular en pleno conflicto con la Iglesia. Fue suspendido en 1956.",
+    "cruces": ["bombardeo-1955"],
+    "debates": [
+      "¿Avance de derechos civiles o arma en la disputa política con la Iglesia?"
+    ],
+    "fuentes": [],
+    "etiquetas": ["derechos civiles", "Iglesia"],
+    "estado": "borrador"
+  }
+]

@@ -1,0 +1,88 @@
+[
+  {
+    "id": "roca-runciman",
+    "capa": "economia",
+    "fecha": "1933-05-01",
+    "titulo": "Pacto Roca-Runciman",
+    "resumen": "Garantiza una cuota de carne argentina en el mercado británico a cambio de concesiones a capitales británicos.",
+    "cruces": ["justo-1932", "justo"],
+    "debates": [
+      "Lisandro de la Torre lo denunció en el Senado; en ese debate fue asesinado el senador Bordabehere (1935).",
+      "¿Entreguismo o pragmatismo frente al cierre del comercio mundial tras la conferencia de Ottawa (1932)?"
+    ],
+    "fuentes": [],
+    "etiquetas": ["comercio exterior", "Reino Unido", "carne"],
+    "estado": "borrador"
+  },
+  {
+    "id": "bcra-1935",
+    "capa": "economia",
+    "fecha": "1935",
+    "titulo": "Creación del Banco Central",
+    "resumen": "Nace como entidad mixta con participación de bancos privados. Prebisch es su primer gerente general.",
+    "cruces": ["prebisch", "iapi-1946"],
+    "debates": [
+      "Se lo lee como modernización técnica del Estado o como herramienta al servicio del modelo agroexportador y sus acreedores."
+    ],
+    "fuentes": [],
+    "etiquetas": ["moneda", "Estado"],
+    "estado": "borrador"
+  },
+  {
+    "id": "plan-pinedo",
+    "capa": "economia",
+    "fecha": "1940-11",
+    "titulo": "Plan Pinedo",
+    "resumen": "Propone impulsar la industria sin abandonar el agro. El Congreso no lo aprueba.",
+    "cruces": ["justo-1932", "ortiz-castillo"],
+    "debates": [
+      "Muchos economistas lo ven como una \"oportunidad perdida\" de industrializar con orientación exportadora."
+    ],
+    "fuentes": [],
+    "etiquetas": ["industria"],
+    "estado": "borrador"
+  },
+  {
+    "id": "iapi-1946",
+    "capa": "economia",
+    "fecha": "1946",
+    "titulo": "IAPI y nacionalización del Banco Central",
+    "resumen": "El Estado monopoliza el comercio exterior de granos y transfiere renta agraria hacia la industria y el salario.",
+    "cruces": ["elecciones-1946", "bcra-1935"],
+    "debates": [
+      "¿Motor de la redistribución o desincentivo que deprimió la producción agraria? Es uno de los debates centrales sobre la economía peronista."
+    ],
+    "fuentes": [],
+    "etiquetas": ["comercio exterior", "Estado", "agro"],
+    "estado": "borrador"
+  },
+  {
+    "id": "independencia-economica",
+    "capa": "economia",
+    "fecha": "1947-07-09",
+    "fecha_fin": "1948-03-01",
+    "titulo": "Independencia económica y ferrocarriles",
+    "resumen": "Se declara la independencia económica, se cancela deuda externa y se compran los ferrocarriles británicos, traspasados en marzo de 1948.",
+    "cruces": ["constitucion-1949", "iapi-1946"],
+    "debates": [
+      "Se discute el precio pagado, el estado del material rodante y el uso de las libras bloqueadas en Londres."
+    ],
+    "fuentes": [],
+    "etiquetas": ["nacionalizaciones", "ferrocarriles", "deuda"],
+    "estado": "borrador"
+  },
+  {
+    "id": "plan-emergencia-1952",
+    "capa": "economia",
+    "fecha": "1952",
+    "titulo": "Plan de Emergencia",
+    "resumen": "Tras la sequía y la caída de reservas llegan el congelamiento salarial, el incentivo al agro y la búsqueda de inversión extranjera.",
+    "cruces": ["eva-peron", "peron"],
+    "debates": [
+      "¿Giro ortodoxo del peronismo o adaptación coherente con su programa? Sigue en discusión."
+    ],
+    "fuentes": [],
+    "etiquetas": ["crisis", "ajuste"],
+    "estado": "borrador"
+  }
+]

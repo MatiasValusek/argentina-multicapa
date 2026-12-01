@@ -1,0 +1,117 @@
+[
+  {
+    "id": "golpe-1930",
+    "capa": "politica",
+    "fecha": "1930-09-06",
+    "titulo": "Golpe de 1930",
+    "resumen": "Uriburu derroca a Yrigoyen. Es el primer golpe de Estado exitoso del siglo XX. Días después la Corte Suprema lo convalida con la doctrina de los gobiernos de facto.",
+    "cruces": ["cgt-1930", "uriburu"],
+    "debates": [
+      "¿Causa económica (el impacto del crack del 29) o crisis de legitimidad del segundo yrigoyenismo?",
+      "Dentro del golpe convivieron dos proyectos: el nacionalismo católico y corporativista de Uriburu y el liberalismo conservador que terminó imponiéndose con Justo."
+    ],
+    "fuentes": [],
+    "etiquetas": ["golpe de Estado", "Corte Suprema"],
+    "estado": "borrador"
+  },
+  {
+    "id": "justo-1932",
+    "capa": "politica",
+    "fecha": "1932-02-20",
+    "titulo": "Justo y el fraude patriótico",
+    "resumen": "Asume Justo tras elecciones con la fórmula radical vetada. La Concordancia gobierna con fraude electoral sistemático.",
+    "cruces": ["roca-runciman", "justo"],
+    "debates": [
+      "\"Década infame\" es el nombre que le dio José Luis Torres. Otros autores hablan de \"restauración conservadora\" y destacan la modernización estatal y económica del período."
+    ],
+    "fuentes": [],
+    "etiquetas": ["fraude", "Concordancia"],
+    "estado": "borrador"
+  },
+  {
+    "id": "golpe-1943",
+    "capa": "politica",
+    "fecha": "1943-06-04",
+    "titulo": "Golpe del GOU",
+    "resumen": "Un golpe militar termina con la Concordancia. Desde ese gobierno emerge Perón.",
+    "cruces": ["secretaria-trabajo", "peron"],
+    "debates": [
+      "La neutralidad en la Segunda Guerra, las simpatías con el Eje y el nacionalismo: el peso de cada factor sigue en discusión."
+    ],
+    "fuentes": [],
+    "etiquetas": ["golpe de Estado", "GOU"],
+    "estado": "borrador"
+  },
+  {
+    "id": "17-octubre-1945",
+    "capa": "politica",
+    "fecha": "1945-10-17",
+    "titulo": "17 de octubre",
+    "resumen": "Una movilización obrera masiva exige la liberación de Perón, detenido en la isla Martín García.",
+    "cruces": ["secretaria-trabajo", "eva-peron"],
+    "debates": [
+      "¿Movilización espontánea u organizada? La CGT había convocado a huelga para el 18, pero las columnas llegaron el 17."
+    ],
+    "fuentes": [],
+    "etiquetas": ["movimiento obrero"],
+    "estado": "borrador"
+  },
+  {
+    "id": "elecciones-1946",
+    "capa": "politica",
+    "fecha": "1946-02-24",
+    "titulo": "Perón presidente",
+    "resumen": "Perón le gana a la Unión Democrática, que reunía desde conservadores hasta comunistas. La consigna \"Braden o Perón\" marcó la campaña.",
+    "cruces": ["iapi-1946", "peron"],
+    "debates": [
+      "Germani explica el peronismo por la llegada de masas migrantes \"disponibles\" del interior.",
+      "Murmis y Portantiero destacan el papel de los obreros ya sindicalizados y de una alianza de clases."
+    ],
+    "fuentes": [],
+    "etiquetas": ["elecciones", "peronismo"],
+    "estado": "borrador"
+  },
+  {
+    "id": "constitucion-1949",
+    "capa": "politica",
+    "fecha": "1949-03-11",
+    "titulo": "Reforma constitucional de 1949",
+    "resumen": "Incorpora derechos del trabajador, la familia y la ancianidad, la función social de la propiedad y la propiedad estatal de los recursos naturales. Habilita la reelección presidencial.",
+    "cruces": ["gratuidad-universitaria", "independencia-economica"],
+    "debates": [
+      "Se cuestionó la validez del procedimiento de convocatoria.",
+      "Fue derogada por proclama militar en 1956; el artículo 14 bis de 1957 recuperó parte de los derechos sociales."
+    ],
+    "fuentes": [],
+    "etiquetas": ["constitución", "derechos sociales"],
+    "estado": "borrador"
+  },
+  {
+    "id": "bombardeo-1955",
+    "capa": "politica",
+    "fecha": "1955-06-16",
+    "titulo": "Bombardeo de Plaza de Mayo",
+    "resumen": "Aviones de la Marina y la Fuerza Aérea bombardean la plaza en un intento de golpe. Más de 300 muertos, en su mayoría civiles. Esa noche se queman iglesias.",
+    "cruces": ["divorcio-1954", "golpe-1955"],
+    "debates": [
+      "Durante décadas estuvo casi ausente de la memoria oficial. Hoy se lo estudia como antecedente del terrorismo de Estado."
+    ],
+    "fuentes": [],
+    "etiquetas": ["violencia política", "Fuerzas Armadas"],
+    "estado": "borrador"
+  },
+  {
+    "id": "golpe-1955",
+    "capa": "politica",
+    "fecha": "1955-09-16",
+    "titulo": "Golpe de 1955",
+    "resumen": "La autodenominada Revolución Libertadora derroca a Perón. Gobiernan Lonardi y después Aramburu. Siguen 18 años de proscripción del peronismo.",
+    "cruces": ["bombardeo-1955", "peron"],
+    "debates": [
+      "¿Restauración democrática o dictadura? Las dos lecturas persisten en la historiografía y en la memoria política."
+    ],
+    "fuentes": [],
+    "etiquetas": ["golpe de Estado", "proscripción"],
+    "estado": "borrador"
+  }
+]

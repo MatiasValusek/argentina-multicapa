@@ -1,0 +1,90 @@
+[
+  {
+    "id": "uriburu",
+    "capa": "actores",
+    "fecha": "1930-09-06",
+    "fecha_fin": "1932-02-20",
+    "fila": 0,
+    "titulo": "José Félix Uriburu",
+    "resumen": "Encabeza el golpe de 1930 con un proyecto corporativista que no logra imponer.",
+    "cruces": ["golpe-1930"],
+    "debates": ["Representa la vertiente nacionalista y antiliberal del golpe."],
+    "fuentes": [],
+    "etiquetas": ["militares"],
+    "estado": "borrador"
+  },
+  {
+    "id": "justo",
+    "capa": "actores",
+    "fecha": "1932-02-20",
+    "fecha_fin": "1938-02-20",
+    "fila": 0,
+    "titulo": "Agustín P. Justo",
+    "resumen": "Presidente de la Concordancia.",
+    "cruces": ["justo-1932", "roca-runciman"],
+    "debates": ["Fraude electoral y modernización estatal conviven en el mismo gobierno."],
+    "fuentes": [],
+    "etiquetas": ["presidentes"],
+    "estado": "borrador"
+  },
+  {
+    "id": "ortiz-castillo",
+    "capa": "actores",
+    "fecha": "1938-02-20",
+    "fecha_fin": "1943-06-04",
+    "fila": 0,
+    "titulo": "Ortiz y Castillo",
+    "resumen": "Ortiz intenta limpiar el fraude. Por su enfermedad asume el vicepresidente Castillo, que lo restablece.",
+    "cruces": ["plan-pinedo", "golpe-1943"],
+    "debates": ["Ese intento fallido de apertura es clave para entender el golpe de 1943."],
+    "fuentes": [],
+    "etiquetas": ["presidentes"],
+    "estado": "borrador"
+  },
+  {
+    "id": "peron",
+    "capa": "actores",
+    "fecha": "1943-06-04",
+    "fecha_fin": "1955-09-16",
+    "fila": 0,
+    "titulo": "Juan Domingo Perón",
+    "resumen": "Secretario de Trabajo, vicepresidente y presidente en dos mandatos consecutivos.",
+    "cruces": ["secretaria-trabajo", "17-octubre-1945", "elecciones-1946", "golpe-1955"],
+    "debates": [
+      "Es la figura más disputada del siglo XX argentino. Una ficha completa tiene que mostrar los derechos sociales y también la persecución opositora, la censura y el culto a la personalidad."
+    ],
+    "fuentes": [],
+    "etiquetas": ["presidentes", "peronismo"],
+    "estado": "borrador"
+  },
+  {
+    "id": "prebisch",
+    "capa": "actores",
+    "fecha": "1935",
+    "fecha_fin": "1943-10",
+    "fila": 1,
+    "titulo": "Raúl Prebisch",
+    "resumen": "Gerente general del Banco Central. Después, desde la CEPAL, formula la teoría centro-periferia.",
+    "cruces": ["bcra-1935"],
+    "debates": ["Sus ideas influyen en el desarrollismo latinoamericano."],
+    "fuentes": [],
+    "etiquetas": ["economistas"],
+    "estado": "borrador"
+  },
+  {
+    "id": "eva-peron",
+    "capa": "actores",
+    "fecha": "1946-06-04",
+    "fecha_fin": "1952-07-26",
+    "fila": 1,
+    "titulo": "Eva Perón",
+    "resumen": "Fundación Eva Perón, Partido Peronista Femenino e impulso del voto femenino. Muere el 26 de julio de 1952.",
+    "cruces": ["voto-femenino", "votantes-1951", "17-octubre-1945"],
+    "debates": [
+      "Dos lecturas enfrentadas: abanderada de los humildes o figura del clientelismo y del culto personal."
+    ],
+    "fuentes": [],
+    "etiquetas": ["mujeres", "peronismo"],
+    "estado": "borrador"
+  }
+]
