@@ -1,0 +1,37 @@
+export interface Capa {
+  id: string;
+  nombre: string;
+  color: string;
+  descripcion: string;
+}
+
+export interface Fuente {
+  /** Cita completa, por ejemplo: Romero, L. A. (2012). Breve historia contemporánea de la Argentina. FCE. */
+  cita: string;
+  url?: string;
+  tipo?: "primaria" | "secundaria" | "datos" | "audiovisual";
+}
+
+export interface Evento {
+  id: string;
+  capa: string;
+  /** AAAA, AAAA-MM o AAAA-MM-DD */
+  fecha: string;
+  fecha_fin?: string;
+  /** Solo capa actores: fila donde se dibuja la barra (0, 1, …) */
+  fila?: number;
+  titulo: string;
+  resumen: string;
+  cruces: string[];
+  debates: string[];
+  fuentes: Fuente[];
+  etiquetas?: string[];
+  estado?: "borrador" | "revisado";
+}
+
+export interface Periodo {
+  capa: string;
+  inicio: string;
+  fin: string;
+  nombre: string;
+}
