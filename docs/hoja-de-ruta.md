@@ -1,0 +1,29 @@
+# Hoja de ruta
+
+## Etapa 1 · Prototipo (hecho)
+- [x] Capas paralelas con períodos de fondo y eventos.
+- [x] Zoom con rueda y pellizco, arrastre, botón para ver todo.
+- [x] Ficha con resumen, cruces entre capas, lecturas en debate, fuentes y estado.
+- [x] Enlace directo a cada evento (`/#id`).
+- [x] Validador de datos.
+- [x] Tramo 1930–1955 en borrador (28 eventos).
+
+## Etapa 2 · Contenido serio del tramo piloto
+- [ ] Cargar fuentes en los 28 eventos y pasarlos a `revisado` (revisión cruzada).
+- [ ] Sumar eventos que faltan: aplicación de la Ley de Residencia contra militantes obreros, asesinato de Bordabehere, Cipriano Reyes y el Partido Laborista, expropiación de La Prensa, conflicto con la Iglesia, contratos petroleros de 1955.
+- [ ] Decidir si el tramo piloto se extiende para atrás (1880–1930) o para adelante (1955–1983).
+
+## Etapa 3 · Capa de datos
+- [ ] Curvas debajo de los eventos: salario real, inflación, PBI per cápita, exportaciones y desocupación.
+- [ ] Definir las series y sus fuentes (INDEC, BCRA, series históricas académicas) antes de dibujar nada.
+
+## Etapa 4 · Producto
+- [ ] Buscador y filtro por etiquetas.
+- [ ] Modo "relato": recorridos guiados (por ejemplo, "Los derechos de las mujeres", "Deuda externa").
+- [ ] Capas nuevas: cultura, relaciones internacionales, territorio.
+- [ ] Publicación (GitHub Pages o Netlify) y dominio propio.
+
+## Preguntas abiertas
+- ¿Público principal: aula de secundaria, universidad o público general?
+- ¿Recorte total: desde los pueblos originarios o desde 1810?
+- ¿Las fichas tienen imágenes? Si las tienen, hay que resolver los derechos (AGN, Caras y Caretas digitalizadas, dominio público).
