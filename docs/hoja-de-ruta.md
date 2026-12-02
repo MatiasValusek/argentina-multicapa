@@ -11,7 +11,7 @@
 - [x] Capa Territorio: provincialización, migraciones internas y urbanización, con 8 eventos conectados a las demás capas.
 
 ## Etapa 2 · Contenido serio del tramo piloto
-- [ ] Cargar fuentes en los 51 eventos y pasarlos a `revisado` (revisión cruzada).
+- [ ] Cargar fuentes en los 54 eventos y pasarlos a `revisado` (revisión cruzada).
 - [x] Sumar eventos que faltan: aplicación de la Ley de Residencia contra militantes obreros, asesinato de Bordabehere, Cipriano Reyes y el Partido Laborista, Partido Peronista Femenino, expropiación de La Prensa, conflicto con la Iglesia, contratos petroleros de 1955.
 - [ ] Decidir si el tramo piloto se extiende para atrás (1880–1930) o para adelante (1955–1983).
 

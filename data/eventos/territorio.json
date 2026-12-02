@@ -50,7 +50,7 @@
     "fecha": "1944-01-15",
     "titulo": "Terremoto de San Juan",
     "resumen": "Un terremoto destruye gran parte de la ciudad de San Juan. El gobierno militar organiza la asistencia y una colecta nacional, y la reconstrucción abre un debate sobre cómo y dónde rehacer la ciudad.",
-    "cruces": ["peron", "eva-peron"],
+    "cruces": ["golpe-1943", "eva-peron"],
     "debates": [
       "La colecta organizada por la Secretaría de Trabajo dio visibilidad pública a Perón; ahí conoció a Eva Duarte. Se discute cuánto pesó el episodio en la construcción de su liderazgo.",
       "La reconstrucción se demoró años, entre proyectos urbanísticos en disputa y conflictos entre Nación y provincia."
@@ -94,7 +94,7 @@
     "fecha": "1953-12",
     "titulo": "Misiones, provincia",
     "resumen": "La Ley 14.294 convierte el territorio nacional de Misiones en provincia.",
-    "cruces": ["peron"],
+    "cruces": ["elecciones-1946"],
     "debates": [
       "Se discute el peso de la frontera con Brasil y Paraguay y de la economía yerbatera en la decisión de provincializar Misiones antes que los territorios patagónicos."
     ],

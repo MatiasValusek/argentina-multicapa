@@ -1,63 +1,5 @@
 [
   {
-    "id": "uriburu",
-    "capa": "actores",
-    "fecha": "1930-09-06",
-    "fecha_fin": "1932-02-20",
-    "fila": 0,
-    "titulo": "José Félix Uriburu",
-    "resumen": "Encabeza el golpe de 1930 con un proyecto corporativista que no logra imponer.",
-    "cruces": ["golpe-1930", "ley-residencia-1930"],
-    "debates": ["Representa la vertiente nacionalista y antiliberal del golpe."],
-    "fuentes": [],
-    "etiquetas": ["golpes de Estado", "Fuerzas Armadas"],
-    "estado": "borrador"
-  },
-  {
-    "id": "justo",
-    "capa": "actores",
-    "fecha": "1932-02-20",
-    "fecha_fin": "1938-02-20",
-    "fila": 0,
-    "titulo": "Agustín P. Justo",
-    "resumen": "Presidente de la Concordancia.",
-    "cruces": ["justo-1932", "roca-runciman", "bordabehere-1935"],
-    "debates": ["Fraude electoral y modernización estatal conviven en el mismo gobierno."],
-    "fuentes": [],
-    "etiquetas": ["elecciones", "Fuerzas Armadas"],
-    "estado": "borrador"
-  },
-  {
-    "id": "ortiz-castillo",
-    "capa": "actores",
-    "fecha": "1938-02-20",
-    "fecha_fin": "1943-06-04",
-    "fila": 0,
-    "titulo": "Ortiz y Castillo",
-    "resumen": "Ortiz intenta limpiar el fraude. Por su enfermedad asume el vicepresidente Castillo, que lo restablece.",
-    "cruces": ["plan-pinedo", "golpe-1943"],
-    "debates": ["Ese intento fallido de apertura es clave para entender el golpe de 1943."],
-    "fuentes": [],
-    "etiquetas": ["elecciones"],
-    "estado": "borrador"
-  },
-  {
-    "id": "peron",
-    "capa": "actores",
-    "fecha": "1943-06-04",
-    "fecha_fin": "1955-09-16",
-    "fila": 0,
-    "titulo": "Juan Domingo Perón",
-    "resumen": "Secretario de Trabajo, vicepresidente y presidente en dos mandatos consecutivos.",
-    "cruces": ["secretaria-trabajo", "17-octubre-1945", "elecciones-1946", "golpe-1955", "terremoto-san-juan", "provincia-misiones", "partido-laborista", "expropiacion-la-prensa", "conflicto-iglesia"],
-    "debates": [
-      "Es la figura más disputada del siglo XX argentino. Una ficha completa tiene que mostrar los derechos sociales y también la persecución opositora, la censura y el culto a la personalidad."
-    ],
-    "fuentes": [],
-    "etiquetas": ["peronismo", "Fuerzas Armadas"],
-    "estado": "borrador"
-  },
-  {
     "id": "prebisch",
     "capa": "actores",
     "fecha": "1935",
@@ -66,9 +8,11 @@
     "titulo": "Raúl Prebisch",
     "resumen": "Gerente general del Banco Central. Después, desde la CEPAL, formula la teoría centro-periferia.",
     "cruces": ["bcra-1935"],
-    "debates": ["Sus ideas influyen en el desarrollismo latinoamericano."],
+    "debates": [
+      "Sus ideas influyen en el desarrollismo latinoamericano."
+    ],
     "fuentes": [],
-    "etiquetas": ["Estado en la economía"],
+    "etiquetas": ["economía", "Estado en la economía"],
     "estado": "borrador"
   },
   {
@@ -84,7 +28,121 @@
       "Dos lecturas enfrentadas: abanderada de los humildes o figura del clientelismo y del culto personal."
     ],
     "fuentes": [],
-    "etiquetas": ["mujeres", "peronismo", "derechos políticos"],
+    "etiquetas": ["mujeres", "peronismo", "dirigencia política"],
+    "estado": "borrador"
+  },
+  {
+    "id": "lugones",
+    "capa": "actores",
+    "fecha": "1930",
+    "fecha_fin": "1938-02-18",
+    "fila": 0,
+    "titulo": "Leopoldo Lugones",
+    "resumen": "Poeta y ensayista, la figura literaria más influyente de su generación. Desde su discurso de 1924 sobre 'la hora de la espada' defiende un gobierno militar y apoya el golpe de 1930. Se suicida en 1938.",
+    "cruces": ["golpe-1930"],
+    "debates": [
+      "Su trayectoria del socialismo juvenil al nacionalismo autoritario es uno de los casos más estudiados de la derecha intelectual argentina.",
+      "Su hijo, Leopoldo Lugones (h), dirigió bajo Uriburu la Sección Especial de la policía, asociada al uso de la picana eléctrica contra presos políticos."
+    ],
+    "fuentes": [],
+    "etiquetas": ["cultura", "golpes de Estado"],
+    "estado": "borrador"
+  },
+  {
+    "id": "lisandro-de-la-torre",
+    "capa": "actores",
+    "fecha": "1932",
+    "fecha_fin": "1939-01-05",
+    "fila": 2,
+    "titulo": "Lisandro de la Torre",
+    "resumen": "Senador por Santa Fe del Partido Demócrata Progresista. En 1935 encabeza la investigación del Senado sobre el comercio de carnes y acusa a frigoríficos y funcionarios. Se suicida en enero de 1939.",
+    "cruces": ["bordabehere-1935", "roca-runciman", "justo-1932"],
+    "debates": [
+      "Para la tradición liberal-democrática y para el nacionalismo de FORJA fue, por razones distintas, el símbolo de la denuncia contra la 'Década infame'."
+    ],
+    "fuentes": [],
+    "etiquetas": ["dirigencia política", "agro", "Reino Unido"],
+    "estado": "borrador"
+  },
+  {
+    "id": "moreau-de-justo",
+    "capa": "actores",
+    "fecha": "1930",
+    "fecha_fin": "1955-12",
+    "fila": 3,
+    "titulo": "Alicia Moreau de Justo",
+    "resumen": "Médica y dirigente del Partido Socialista, una de las principales impulsoras del sufragio femenino desde la década de 1910. Durante el peronismo integra la oposición.",
+    "cruces": ["voto-femenino", "elecciones-1946"],
+    "debates": [
+      "La historiografía de las mujeres discute por qué la ley de 1947 quedó asociada casi solo a Eva Perón y no al sufragismo socialista y feminista que la reclamó durante décadas."
+    ],
+    "fuentes": [],
+    "etiquetas": ["mujeres", "dirigencia política", "derechos políticos"],
+    "estado": "borrador"
+  },
+  {
+    "id": "jauretche",
+    "capa": "actores",
+    "fecha": "1935-06",
+    "fecha_fin": "1955-12",
+    "fila": 4,
+    "titulo": "Arturo Jauretche",
+    "resumen": "Funda FORJA en 1935, un grupo de radicales nacionalistas que denuncia la dependencia económica de Gran Bretaña. Apoya al peronismo y preside el Banco de la Provincia de Buenos Aires entre 1946 y 1950.",
+    "cruces": ["roca-runciman", "17-octubre-1945"],
+    "debates": [
+      "Para el nacionalismo popular es un pensador central de la 'cuestión nacional'; sus críticos señalan el carácter polémico y poco sistemático de sus ensayos y su adhesión al peronismo."
+    ],
+    "fuentes": [],
+    "etiquetas": ["cultura", "Reino Unido", "peronismo"],
+    "estado": "borrador"
+  },
+  {
+    "id": "houssay",
+    "capa": "actores",
+    "fecha": "1943",
+    "fecha_fin": "1955-12",
+    "fila": 0,
+    "titulo": "Bernardo Houssay",
+    "resumen": "Fisiólogo. En 1943 es separado de su cátedra en la Universidad de Buenos Aires por firmar un manifiesto que reclamaba la normalización democrática. En 1947 recibe el Premio Nobel de Medicina mientras trabaja en un instituto privado.",
+    "cruces": ["golpe-1943", "gratuidad-universitaria"],
+    "debates": [
+      "Su caso es central en el debate sobre la intervención de las universidades por el gobierno militar y el peronismo, y sobre la emigración de científicos."
+    ],
+    "fuentes": [],
+    "etiquetas": ["ciencia", "educación"],
+    "estado": "borrador"
+  },
+  {
+    "id": "cipriano-reyes",
+    "capa": "actores",
+    "fecha": "1943",
+    "fecha_fin": "1955-09",
+    "fila": 2,
+    "titulo": "Cipriano Reyes",
+    "resumen": "Dirigente de los obreros de la carne de Berisso. Moviliza a los trabajadores de los frigoríficos el 17 de octubre de 1945 y funda el Partido Laborista. Se opone a su disolución y en 1948 es detenido; queda preso hasta 1955.",
+    "cruces": ["17-octubre-1945", "partido-laborista", "secretaria-trabajo"],
+    "debates": [
+      "Su autobiografía, 'Yo hice el 17 de octubre', disputa el relato oficial que centró la jornada en Perón y Eva Perón.",
+      "Denunció torturas durante su detención; su caso es uno de los más citados sobre la persecución a disidentes del propio peronismo."
+    ],
+    "fuentes": [],
+    "etiquetas": ["sindical", "movimiento obrero", "violencia política"],
+    "estado": "borrador"
+  },
+  {
+    "id": "liga-derechos-hombre",
+    "capa": "actores",
+    "fecha": "1937",
+    "fecha_fin": "1955-12",
+    "fila": 5,
+    "titulo": "Liga por los Derechos del Hombre",
+    "resumen": "Se funda la Liga Argentina por los Derechos del Hombre, que defiende a presos políticos y denuncia torturas. Sigue en actividad.",
+    "cruces": ["ley-residencia-1930", "justo-1932"],
+    "debates": [
+      "Su cercanía con el Partido Comunista hizo que gobiernos de distinto signo la acusaran de parcialidad; para sus defensores fue durante décadas una de las pocas organizaciones que documentó la represión."
+    ],
+    "fuentes": [],
+    "etiquetas": ["derechos humanos", "violencia política"],
     "estado": "borrador"
   }
 ]

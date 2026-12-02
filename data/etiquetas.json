@@ -24,5 +24,11 @@
   { "nombre": "Reino Unido", "descripcion": "Relaciones con Gran Bretaña, principal socio comercial del período." },
   { "nombre": "migraciones", "descripcion": "Migraciones internas, inmigración y exilio." },
   { "nombre": "urbanización", "descripcion": "Crecimiento de las ciudades, vivienda, villas y conurbano." },
-  { "nombre": "territorios nacionales", "descripcion": "Territorios nacionales y su provincialización." }
+  { "nombre": "territorios nacionales", "descripcion": "Territorios nacionales y su provincialización." },
+  { "nombre": "dirigencia política", "descripcion": "Tipo de actor: dirigentes de partidos y legisladores que no fueron presidentes." },
+  { "nombre": "sindical", "descripcion": "Tipo de actor: dirigentes y organizaciones sindicales." },
+  { "nombre": "cultura", "descripcion": "Tipo de actor: escritores, artistas, intelectuales y periodistas." },
+  { "nombre": "ciencia", "descripcion": "Tipo de actor: científicos e instituciones científicas." },
+  { "nombre": "economía", "descripcion": "Tipo de actor: economistas, funcionarios económicos y empresarios." },
+  { "nombre": "derechos humanos", "descripcion": "Tipo de actor: personas y organizaciones de defensa de los derechos humanos." }
 ]

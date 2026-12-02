@@ -19,7 +19,7 @@
     "fecha": "1943-11",
     "titulo": "Secretaría de Trabajo y Previsión",
     "resumen": "Perón la dirige y la convierte en la base de su alianza con los sindicatos: convenios colectivos, tribunales del trabajo y jubilaciones.",
-    "cruces": ["17-octubre-1945", "peron", "migraciones-internas", "partido-laborista"],
+    "cruces": ["17-octubre-1945", "golpe-1943", "migraciones-internas", "partido-laborista", "cipriano-reyes"],
     "debates": [
       "¿Reconocimiento de derechos o cooptación del movimiento obrero? Probablemente las dos cosas."
     ],
@@ -47,7 +47,7 @@
     "fecha": "1947-09-23",
     "titulo": "Voto femenino",
     "resumen": "La Ley 13.010 consagra el sufragio de las mujeres.",
-    "cruces": ["eva-peron", "votantes-1951", "censo-1947", "partido-peronista-femenino"],
+    "cruces": ["eva-peron", "votantes-1951", "censo-1947", "partido-peronista-femenino", "moreau-de-justo"],
     "debates": [
       "¿Conquista de décadas de lucha sufragista (Julieta Lanteri, Alicia Moreau de Justo) o concesión del peronismo?",
       "San Juan ya lo había reconocido en el ámbito provincial en 1927."
@@ -76,7 +76,7 @@
     "fecha": "1949-11-22",
     "titulo": "Gratuidad universitaria",
     "resumen": "Un decreto suprime los aranceles universitarios.",
-    "cruces": ["constitucion-1949"],
+    "cruces": ["constitucion-1949", "houssay"],
     "debates": [
       "Amplió el acceso a la universidad en paralelo a la intervención política de las casas de estudio."
     ],
@@ -118,7 +118,7 @@
     "fecha": "1930",
     "titulo": "Deportaciones de militantes",
     "resumen": "Tras el golpe, el gobierno de Uriburu aplica la Ley de Residencia (Ley 4144, sancionada en 1902) para deportar a militantes obreros extranjeros, en especial anarquistas y comunistas. El estado de sitio permite además detenciones sin proceso judicial.",
-    "cruces": ["uriburu", "golpe-1930"],
+    "cruces": ["golpe-1930", "liga-derechos-hombre"],
     "debates": [
       "Para la historiografía del movimiento obrero, la represión de 1930-1932 aceleró el declive del anarquismo y el ascenso de corrientes sindicalistas y socialistas más dispuestas a negociar con el Estado.",
       "La ley, vigente desde 1902, vinculaba conflicto social con inmigración: el problema se atribuía a 'agitadores extranjeros' y no a las condiciones de trabajo."

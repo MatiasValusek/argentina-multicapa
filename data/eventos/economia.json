@@ -5,7 +5,7 @@
     "fecha": "1933-05-01",
     "titulo": "Pacto Roca-Runciman",
     "resumen": "Garantiza una cuota de carne argentina en el mercado británico a cambio de concesiones a capitales británicos.",
-    "cruces": ["justo-1932", "justo", "ottawa-1932", "vialidad-1932", "bordabehere-1935"],
+    "cruces": ["justo-1932", "ottawa-1932", "vialidad-1932", "bordabehere-1935", "lisandro-de-la-torre", "jauretche"],
     "debates": [
       "Lisandro de la Torre lo denunció en el Senado; en ese debate fue asesinado el senador Bordabehere (1935).",
       "¿Entreguismo o pragmatismo frente al cierre del comercio mundial tras la conferencia de Ottawa (1932)?"
@@ -34,7 +34,7 @@
     "fecha": "1940-11",
     "titulo": "Plan Pinedo",
     "resumen": "Propone impulsar la industria sin abandonar el agro. El Congreso no lo aprueba.",
-    "cruces": ["justo-1932", "ortiz-castillo", "segunda-guerra", "migraciones-internas"],
+    "cruces": ["justo-1932", "segunda-guerra", "migraciones-internas"],
     "debates": [
       "Muchos economistas lo ven como una \"oportunidad perdida\" de industrializar con orientación exportadora."
     ],
@@ -77,7 +77,7 @@
     "fecha": "1952",
     "titulo": "Plan de Emergencia",
     "resumen": "Tras la sequía y la caída de reservas llegan el congelamiento salarial, el incentivo al agro y la búsqueda de inversión extranjera.",
-    "cruces": ["eva-peron", "peron", "plan-marshall"],
+    "cruces": ["eva-peron", "plan-marshall"],
     "debates": [
       "¿Giro ortodoxo del peronismo o adaptación coherente con su programa? Sigue en discusión."
     ],

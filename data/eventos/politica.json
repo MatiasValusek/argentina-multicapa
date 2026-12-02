@@ -5,7 +5,7 @@
     "fecha": "1930-09-06",
     "titulo": "Golpe de 1930",
     "resumen": "Uriburu derroca a Yrigoyen. Es el primer golpe de Estado exitoso del siglo XX. Días después la Corte Suprema lo convalida con la doctrina de los gobiernos de facto.",
-    "cruces": ["cgt-1930", "uriburu", "crack-1929", "ley-residencia-1930"],
+    "cruces": ["cgt-1930", "crack-1929", "ley-residencia-1930", "lugones"],
     "debates": [
       "¿Causa económica (el impacto del crack del 29) o crisis de legitimidad del segundo yrigoyenismo?",
       "Dentro del golpe convivieron dos proyectos: el nacionalismo católico y corporativista de Uriburu y el liberalismo conservador que terminó imponiéndose con Justo."
@@ -20,7 +20,7 @@
     "fecha": "1932-02-20",
     "titulo": "Justo y el fraude patriótico",
     "resumen": "Asume Justo tras elecciones con la fórmula radical vetada. La Concordancia gobierna con fraude electoral sistemático.",
-    "cruces": ["roca-runciman", "justo", "villa-desocupacion", "vialidad-1932"],
+    "cruces": ["roca-runciman", "villa-desocupacion", "vialidad-1932", "lisandro-de-la-torre", "liga-derechos-hombre"],
     "debates": [
       "\"Década infame\" es el nombre que le dio José Luis Torres. Otros autores hablan de \"restauración conservadora\" y destacan la modernización estatal y económica del período."
     ],
@@ -34,7 +34,7 @@
     "fecha": "1943-06-04",
     "titulo": "Golpe del GOU",
     "resumen": "Un golpe militar termina con la Concordancia. Desde ese gobierno emerge Perón.",
-    "cruces": ["secretaria-trabajo", "peron", "segunda-guerra"],
+    "cruces": ["secretaria-trabajo", "segunda-guerra", "houssay"],
     "debates": [
       "La neutralidad en la Segunda Guerra, las simpatías con el Eje y el nacionalismo: el peso de cada factor sigue en discusión."
     ],
@@ -48,7 +48,7 @@
     "fecha": "1945-10-17",
     "titulo": "17 de octubre",
     "resumen": "Una movilización obrera masiva exige la liberación de Perón, detenido en la isla Martín García.",
-    "cruces": ["secretaria-trabajo", "eva-peron", "migraciones-internas"],
+    "cruces": ["secretaria-trabajo", "eva-peron", "migraciones-internas", "jauretche", "cipriano-reyes"],
     "debates": [
       "¿Movilización espontánea u organizada? La CGT había convocado a huelga para el 18, pero las columnas llegaron el 17."
     ],
@@ -62,7 +62,7 @@
     "fecha": "1946-02-24",
     "titulo": "Perón presidente",
     "resumen": "Perón le gana a la Unión Democrática, que reunía desde conservadores hasta comunistas. La consigna \"Braden o Perón\" marcó la campaña.",
-    "cruces": ["iapi-1946", "peron", "braden-1945"],
+    "cruces": ["iapi-1946", "braden-1945", "moreau-de-justo"],
     "debates": [
       "Germani explica el peronismo por la llegada de masas migrantes \"disponibles\" del interior.",
       "Murmis y Portantiero destacan el papel de los obreros ya sindicalizados y de una alianza de clases."
@@ -106,7 +106,7 @@
     "fecha": "1955-09-16",
     "titulo": "Golpe de 1955",
     "resumen": "La autodenominada Revolución Libertadora derroca a Perón. Gobiernan Lonardi y después Aramburu. Siguen 18 años de proscripción del peronismo.",
-    "cruces": ["bombardeo-1955", "peron", "provincializacion-1955", "contratos-california"],
+    "cruces": ["bombardeo-1955", "provincializacion-1955", "contratos-california"],
     "debates": [
       "¿Restauración democrática o dictadura? Las dos lecturas persisten en la historiografía y en la memoria política."
     ],
@@ -120,7 +120,7 @@
     "fecha": "1935-07-23",
     "titulo": "Asesinato de Bordabehere",
     "resumen": "Durante el debate en el Senado sobre el comercio de carnes impulsado por Lisandro de la Torre, Ramón Valdez Cora dispara en el recinto y mata al senador electo por Santa Fe Enzo Bordabehere, del Partido Demócrata Progresista.",
-    "cruces": ["roca-runciman", "justo"],
+    "cruces": ["roca-runciman", "lisandro-de-la-torre"],
     "debates": [
       "¿Ataque dirigido contra De la Torre para frenar su denuncia sobre los frigoríficos y el Pacto Roca-Runciman, o episodio aislado? Para buena parte de la historiografía, se volvió el símbolo de la llamada 'Década infame'.",
       "El debate de las carnes expuso la relación entre el gobierno, los frigoríficos de capital británico y estadounidense y los grandes invernadores."
@@ -136,7 +136,7 @@
     "fecha_fin": "1946-05",
     "titulo": "Cipriano Reyes y el laborismo",
     "resumen": "Dirigentes sindicales, entre ellos Cipriano Reyes y Luis Gay, fundan el Partido Laborista, que lleva la candidatura de Perón en 1946. En mayo de 1946 Perón ordena disolverlo para crear un partido único; Reyes se niega, en 1948 es detenido acusado de conspirar y queda preso hasta 1955.",
-    "cruces": ["peron", "secretaria-trabajo"],
+    "cruces": ["secretaria-trabajo", "cipriano-reyes"],
     "debates": [
       "Para autores como Juan Carlos Torre, el laborismo expresaba una 'vieja guardia sindical' con proyecto propio, que Perón subordinó para asegurar su liderazgo.",
       "La prisión de Reyes es uno de los casos citados sobre la persecución a opositores durante el peronismo, incluidos los surgidos de sus propias filas."
@@ -165,7 +165,7 @@
     "fecha": "1951-04",
     "titulo": "Expropiación de La Prensa",
     "resumen": "Tras un conflicto con el sindicato de vendedores de diarios que paraliza al diario desde enero, el Congreso expropia La Prensa, de la familia Gainza Paz, y el diario pasa a la CGT. Vuelve a sus dueños después del golpe de 1955.",
-    "cruces": ["votantes-1951", "peron", "cgt-1930"],
+    "cruces": ["votantes-1951", "cgt-1930"],
     "debates": [
       "Para la oposición y para la prensa internacional fue un caso de censura; el gobierno lo presentó como una respuesta a un diario que representaba intereses oligárquicos y extranjeros.",
       "Se inscribe en un proceso más amplio de control de medios durante el peronismo, junto con la compra de diarios y radios por empresarios cercanos al gobierno y la Comisión Visca."
@@ -181,7 +181,7 @@
     "fecha_fin": "1955-06",
     "titulo": "Conflicto con la Iglesia",
     "resumen": "El gobierno enfrenta a la jerarquía católica: sanciona el divorcio, suprime la enseñanza religiosa en las escuelas y convoca a una reforma para separar la Iglesia del Estado. La procesión de Corpus Christi del 11 de junio de 1955 se convierte en una marcha opositora, y tras el bombardeo del 16 de junio se incendian iglesias en Buenos Aires.",
-    "cruces": ["divorcio-1954", "peron"],
+    "cruces": ["divorcio-1954"],
     "debates": [
       "¿Por qué un gobierno que había incorporado la enseñanza religiosa en 1947 rompe con la Iglesia? Las explicaciones van desde la competencia por organizar a la juventud y a los trabajadores hasta la lectura de que la Iglesia se había vuelto el refugio de la oposición.",
       "La responsabilidad por la quema de iglesias sigue discutida: se atribuyó a grupos peronistas y también se habló de provocadores."

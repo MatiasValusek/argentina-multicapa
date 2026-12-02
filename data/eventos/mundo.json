@@ -34,7 +34,7 @@
     "fecha_fin": "1939-04-01",
     "titulo": "Guerra Civil Española",
     "resumen": "La guerra en España divide a la opinión pública argentina entre republicanos y franquistas, y después trae una ola de exiliados.",
-    "cruces": ["justo"],
+    "cruces": ["justo-1932"],
     "debates": [
       "Ayudó a ordenar la política argentina en el eje fascismo-antifascismo, que reaparece en la Unión Democrática de 1945."
     ],
@@ -63,7 +63,7 @@
     "fecha_fin": "1945-03-27",
     "titulo": "Ruptura con el Eje",
     "resumen": "Bajo presión de Estados Unidos, la Argentina rompe relaciones con Alemania y Japón en enero de 1944 y les declara la guerra en marzo de 1945, semanas antes del final.",
-    "cruces": ["golpe-1943", "peron"],
+    "cruces": ["golpe-1943"],
     "debates": [
       "Para unos fue una adaptación tardía e inevitable; para otros, una capitulación ante Washington."
     ],
@@ -92,7 +92,7 @@
     "fecha": "1947-07-06",
     "titulo": "Guerra Fría y Tercera Posición",
     "resumen": "Con el mundo dividido entre Estados Unidos y la Unión Soviética, Perón proclama la Tercera Posición: ni capitalismo ni comunismo.",
-    "cruces": ["independencia-economica", "peron", "contratos-california"],
+    "cruces": ["independencia-economica", "elecciones-1946", "contratos-california"],
     "debates": [
       "¿Política exterior autónoma o discurso con poco margen real, en un continente bajo influencia estadounidense?"
     ],
