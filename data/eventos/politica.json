@@ -5,7 +5,7 @@
     "fecha": "1930-09-06",
     "titulo": "Golpe de 1930",
     "resumen": "Uriburu derroca a Yrigoyen. Es el primer golpe de Estado exitoso del siglo XX. Días después la Corte Suprema lo convalida con la doctrina de los gobiernos de facto.",
-    "cruces": ["cgt-1930", "uriburu"],
+    "cruces": ["cgt-1930", "uriburu", "crack-1929"],
     "debates": [
       "¿Causa económica (el impacto del crack del 29) o crisis de legitimidad del segundo yrigoyenismo?",
       "Dentro del golpe convivieron dos proyectos: el nacionalismo católico y corporativista de Uriburu y el liberalismo conservador que terminó imponiéndose con Justo."
@@ -34,7 +34,7 @@
     "fecha": "1943-06-04",
     "titulo": "Golpe del GOU",
     "resumen": "Un golpe militar termina con la Concordancia. Desde ese gobierno emerge Perón.",
-    "cruces": ["secretaria-trabajo", "peron"],
+    "cruces": ["secretaria-trabajo", "peron", "segunda-guerra"],
     "debates": [
       "La neutralidad en la Segunda Guerra, las simpatías con el Eje y el nacionalismo: el peso de cada factor sigue en discusión."
     ],
@@ -62,7 +62,7 @@
     "fecha": "1946-02-24",
     "titulo": "Perón presidente",
     "resumen": "Perón le gana a la Unión Democrática, que reunía desde conservadores hasta comunistas. La consigna \"Braden o Perón\" marcó la campaña.",
-    "cruces": ["iapi-1946", "peron"],
+    "cruces": ["iapi-1946", "peron", "braden-1945"],
     "debates": [
       "Germani explica el peronismo por la llegada de masas migrantes \"disponibles\" del interior.",
       "Murmis y Portantiero destacan el papel de los obreros ya sindicalizados y de una alianza de clases."

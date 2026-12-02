@@ -1,0 +1,117 @@
+[
+  {
+    "id": "crack-1929",
+    "capa": "mundo",
+    "fecha": "1929-10-29",
+    "titulo": "Crack de Wall Street",
+    "resumen": "Se derrumba la bolsa de Nueva York y empieza la Gran Depresión. Caen los precios y los volúmenes del comercio mundial, y con ellos las exportaciones agropecuarias argentinas.",
+    "cruces": ["golpe-1930", "bcra-1935"],
+    "debates": [
+      "¿La crisis llegó de afuera o expuso el agotamiento de un modelo agroexportador que ya mostraba límites desde la Primera Guerra?"
+    ],
+    "fuentes": [],
+    "etiquetas": ["crisis", "comercio exterior"],
+    "estado": "borrador"
+  },
+  {
+    "id": "ottawa-1932",
+    "capa": "mundo",
+    "fecha": "1932-07",
+    "titulo": "Conferencia de Ottawa",
+    "resumen": "Gran Bretaña acuerda preferencias comerciales con los países de su imperio. La carne argentina queda en desventaja frente a la de Australia y Canadá en su principal mercado.",
+    "cruces": ["roca-runciman"],
+    "debates": [
+      "Es la clave para entender por qué el gobierno argentino negoció el Pacto Roca-Runciman en condiciones tan desfavorables."
+    ],
+    "fuentes": [],
+    "etiquetas": ["comercio exterior", "Reino Unido", "carne"],
+    "estado": "borrador"
+  },
+  {
+    "id": "guerra-civil-espanola",
+    "capa": "mundo",
+    "fecha": "1936-07-18",
+    "fecha_fin": "1939-04-01",
+    "titulo": "Guerra Civil Española",
+    "resumen": "La guerra en España divide a la opinión pública argentina entre republicanos y franquistas, y después trae una ola de exiliados.",
+    "cruces": ["justo"],
+    "debates": [
+      "Ayudó a ordenar la política argentina en el eje fascismo-antifascismo, que reaparece en la Unión Democrática de 1945."
+    ],
+    "fuentes": [],
+    "etiquetas": ["inmigración", "exilio"],
+    "estado": "borrador"
+  },
+  {
+    "id": "segunda-guerra",
+    "capa": "mundo",
+    "fecha": "1939-09-01",
+    "titulo": "Estalla la Segunda Guerra",
+    "resumen": "La guerra corta las importaciones de manufacturas y obliga a producirlas en el país. La Argentina se declara neutral.",
+    "cruces": ["plan-pinedo", "golpe-1943"],
+    "debates": [
+      "¿La neutralidad fue una tradición diplomática, un cálculo comercial con Gran Bretaña o simpatía con el Eje? Las tres lecturas tienen defensores."
+    ],
+    "fuentes": [],
+    "etiquetas": ["guerra", "industria", "neutralidad"],
+    "estado": "borrador"
+  },
+  {
+    "id": "ruptura-eje",
+    "capa": "mundo",
+    "fecha": "1944-01-26",
+    "fecha_fin": "1945-03-27",
+    "titulo": "Ruptura con el Eje",
+    "resumen": "Bajo presión de Estados Unidos, la Argentina rompe relaciones con Alemania y Japón en enero de 1944 y les declara la guerra en marzo de 1945, semanas antes del final.",
+    "cruces": ["golpe-1943", "peron"],
+    "debates": [
+      "Para unos fue una adaptación tardía e inevitable; para otros, una capitulación ante Washington."
+    ],
+    "fuentes": [],
+    "etiquetas": ["Estados Unidos", "neutralidad"],
+    "estado": "borrador"
+  },
+  {
+    "id": "braden-1945",
+    "capa": "mundo",
+    "fecha": "1945-05",
+    "fecha_fin": "1946-02",
+    "titulo": "Braden y el Libro Azul",
+    "resumen": "El embajador estadounidense Spruille Braden se vuelve un actor de la oposición a Perón. En febrero de 1946, Washington publica el Libro Azul, que acusa al gobierno militar de colaborar con el Eje.",
+    "cruces": ["elecciones-1946", "17-octubre-1945"],
+    "debates": [
+      "La intervención estadounidense terminó favoreciendo a Perón, que la convirtió en la consigna \"Braden o Perón\"."
+    ],
+    "fuentes": [],
+    "etiquetas": ["Estados Unidos", "elecciones"],
+    "estado": "borrador"
+  },
+  {
+    "id": "tercera-posicion",
+    "capa": "mundo",
+    "fecha": "1947-07-06",
+    "titulo": "Guerra Fría y Tercera Posición",
+    "resumen": "Con el mundo dividido entre Estados Unidos y la Unión Soviética, Perón proclama la Tercera Posición: ni capitalismo ni comunismo.",
+    "cruces": ["independencia-economica", "peron"],
+    "debates": [
+      "¿Política exterior autónoma o discurso con poco margen real, en un continente bajo influencia estadounidense?"
+    ],
+    "fuentes": [],
+    "etiquetas": ["Guerra Fría", "política exterior"],
+    "estado": "borrador"
+  },
+  {
+    "id": "plan-marshall",
+    "capa": "mundo",
+    "fecha": "1948-04-03",
+    "titulo": "Plan Marshall",
+    "resumen": "Estados Unidos financia la reconstrucción de Europa, pero con restricciones para comprar con esos fondos granos argentinos. La Argentina pierde parte del mercado europeo con el que contaba.",
+    "cruces": ["plan-emergencia-1952", "iapi-1946"],
+    "debates": [
+      "¿Discriminación estadounidense o resultado de una política comercial argentina rígida, con precios altos fijados por el IAPI?"
+    ],
+    "fuentes": [],
+    "etiquetas": ["Estados Unidos", "comercio exterior", "agro"],
+    "estado": "borrador"
+  }
+]
