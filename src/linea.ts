@@ -13,6 +13,8 @@ export interface Estado {
   visibles: Set<string>;
   vista: [number, number];
   seleccionado: string | null;
+  /** Eventos del recorrido activo; null = vista normal. */
+  resaltados: Set<string> | null;
 }
 
 const esc = (s: string) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]!);
@@ -28,6 +30,9 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
     const [a, b] = estado.vista;
     return a + ((px - COL_ETIQUETA) / (ancho() - COL_ETIQUETA - MARGEN_DER)) * (b - a);
   };
+
+  const claseRecorrido = (id: string) =>
+    !estado.resaltados ? "" : estado.resaltados.has(id) ? " resaltado" : " atenuado";
 
   function dibujar() {
     const W = ancho();
@@ -52,7 +57,7 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
           const w = Math.max(xb - xa, 4);
           const sel = estado.seleccionado === a.id;
           const etiqueta = recortar(a.titulo, w - 10);
-          contenido += `<g class="ev" data-id="${a.id}" tabindex="0" role="button" aria-label="${esc(a.titulo)}">
+          contenido += `<g class="ev${claseRecorrido(a.id)}" data-id="${a.id}" tabindex="0" role="button" aria-label="${esc(a.titulo)}">
             <rect x="${xa}" y="${fy}" width="${w}" height="22" rx="4" fill="${capa.color}" fill-opacity="${sel ? 0.35 : 0.16}" stroke="${capa.color}" stroke-width="${sel ? 2 : 0.75}"/>
             ${etiqueta ? `<text x="${xa + 6}" y="${fy + 15}" class="txt-barra" fill="${capa.color}">${esc(etiqueta)}</text>` : ""}
           </g>`;
@@ -64,7 +69,7 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
           const xb = Math.min(x(anioDecimal(p.fin, "inicio")), W - MARGEN_DER);
           if (xb <= xa) continue;
           const etiqueta = recortar(p.nombre, xb - xa - 10);
-          contenido += `<g><title>${esc(p.nombre)}</title>
+          contenido += `<g class="periodo"><title>${esc(p.nombre)}</title>
             <rect x="${xa}" y="${top + 8}" width="${xb - xa}" height="18" rx="3" fill="${capa.color}" fill-opacity="0.12"/>
             ${etiqueta ? `<text x="${xa + 5}" y="${top + 21}" class="txt-periodo" fill="${capa.color}">${esc(etiqueta)}</text>` : ""}
           </g>`;
@@ -94,6 +99,7 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
 
     svg.setAttribute("viewBox", `0 0 ${W} ${y + 4}`);
     svg.setAttribute("height", String(y + 4));
+    svg.classList.toggle("con-recorrido", estado.resaltados !== null);
     svg.innerHTML = `${eje}<g>${cuerpo}</g>`;
   }
 
@@ -128,7 +134,7 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
       const cy = yBase + u.fila * FILA_EVENTO;
       const sel = estado.seleccionado === u.e.id;
       const tx = aIzq ? `x="${u.px - 11}" text-anchor="end"` : `x="${u.px + 11}"`;
-      svgOut += `<g class="ev" data-id="${u.e.id}" tabindex="0" role="button" aria-label="${esc(u.e.titulo)}">
+      svgOut += `<g class="ev${claseRecorrido(u.e.id)}" data-id="${u.e.id}" tabindex="0" role="button" aria-label="${esc(u.e.titulo)}">
         <title>${esc(u.e.titulo)}</title>
         <circle cx="${u.px}" cy="${cy}" r="${sel ? 8 : 6}" fill="${sel ? color : "var(--fondo)"}" stroke="${color}" stroke-width="2"/>
         ${etiqueta ? `<text ${tx} y="${cy + 4}" class="txt-evento">${esc(etiqueta)}</text>` : ""}

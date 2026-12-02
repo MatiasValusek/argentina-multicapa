@@ -23,7 +23,7 @@
 - [ ] Buscador y filtro por etiquetas.
 - [ ] Modo "relato": recorridos guiados (por ejemplo, "Los derechos de las mujeres", "Deuda externa").
 - [ ] Capa nueva: cultura y medios (tope de 5 o 6 capas visibles).
-- [ ] Recorridos por etiqueta: elegir un tema (mujeres, pueblos originarios, violencia política) e iluminar sus hechos en todas las capas.
+- [x] Recorridos por etiqueta: elegir un tema (mujeres, pueblos originarios, violencia política, Estados Unidos) e iluminar sus hechos en todas las capas.
 - [ ] Publicación (GitHub Pages o Netlify) y dominio propio.
 
 ## Preguntas abiertas

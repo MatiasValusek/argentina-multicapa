@@ -1,0 +1,6 @@
+[
+  { "id": "mujeres", "nombre": "Mujeres", "etiquetas": ["mujeres"] },
+  { "id": "pueblos-originarios", "nombre": "Pueblos originarios", "etiquetas": ["pueblos originarios"] },
+  { "id": "violencia-politica", "nombre": "Violencia política", "etiquetas": ["violencia política"] },
+  { "id": "estados-unidos", "nombre": "Estados Unidos", "etiquetas": ["Estados Unidos"] }
+]

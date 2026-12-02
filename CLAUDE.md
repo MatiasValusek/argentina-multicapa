@@ -9,6 +9,7 @@ Vite + TypeScript, sin frameworks. `npm run dev` (local), `npm run validar` (dat
 - `data/capas.json`: capas (id, nombre, color). Orden = orden en pantalla.
 - `data/periodos.json`: bandas de fondo por capa.
 - `data/eventos/<capa>.json`: un archivo por capa. Formato completo en `CONTRIBUTING.md`.
+- `data/recorridos.json`: temas del selector "Recorrido" (id, nombre, etiquetas). Resalta en todas las capas los eventos con esas etiquetas; el validador exige que cada etiqueta exista.
 - `src/linea.ts` dibujo SVG y zoom · `src/ficha.ts` panel de ficha · `src/datos.ts` carga y fechas.
 
 Para sumar una capa: agregarla en `capas.json`, crear `data/eventos/<id>.json`, sus períodos en `periodos.json`, y cruces de ida y vuelta con eventos de otras capas. No hace falta tocar código.

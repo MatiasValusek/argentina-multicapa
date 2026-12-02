@@ -1,6 +1,7 @@
-import type { Capa, Evento, Periodo } from "./tipos";
+import type { Capa, Evento, Periodo, Recorrido } from "./tipos";
 import capasJson from "../data/capas.json";
 import periodosJson from "../data/periodos.json";
+import recorridosJson from "../data/recorridos.json";
 
 const archivos = import.meta.glob<Evento[]>("../data/eventos/*.json", { eager: true, import: "default" });
 
@@ -9,6 +10,14 @@ export const periodos = periodosJson as Periodo[];
 export const eventos: Evento[] = Object.values(archivos).flat();
 export const porId = new Map(eventos.map((e) => [e.id, e]));
 export const capaPorId = new Map(capas.map((c) => [c.id, c]));
+export const recorridos = recorridosJson as Recorrido[];
+
+/** Ids de los eventos que tienen alguna etiqueta del recorrido. */
+export function eventosDeRecorrido(id: string): Set<string> {
+  const r = recorridos.find((x) => x.id === id);
+  if (!r) return new Set();
+  return new Set(eventos.filter((e) => e.etiquetas?.some((t) => r.etiquetas.includes(t))).map((e) => e.id));
+}
 
 const DIAS_MES = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31];
 

@@ -29,6 +29,13 @@ export interface Evento {
   estado?: "borrador" | "revisado";
 }
 
+/** Tema transversal: resalta en todas las capas los eventos con alguna de sus etiquetas. */
+export interface Recorrido {
+  id: string;
+  nombre: string;
+  etiquetas: string[];
+}
+
 export interface Periodo {
   capa: string;
   inicio: string;

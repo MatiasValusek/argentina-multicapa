@@ -53,6 +53,17 @@ for (const p of leer("periodos.json")) {
   if (!FECHA.test(p.inicio) || !FECHA.test(p.fin)) errores.push(`periodos.json → ${p.nombre}: fechas inválidas`);
 }
 
+const etiquetas = new Set(eventos.flatMap((e) => e.etiquetas ?? []));
+for (const r of leer("recorridos.json")) {
+  if (!r.id || !r.nombre || !Array.isArray(r.etiquetas) || r.etiquetas.length === 0) {
+    errores.push(`recorridos.json → ${r.id ?? "(sin id)"}: necesita id, nombre y al menos una etiqueta`);
+    continue;
+  }
+  for (const t of r.etiquetas) {
+    if (!etiquetas.has(t)) errores.push(`recorridos.json → ${r.id}: ningún evento tiene la etiqueta "${t}"`);
+  }
+}
+
 const borradores = eventos.filter((e) => e.estado !== "revisado").length;
 console.log(`Eventos: ${eventos.length} (${eventos.length - borradores} revisados, ${borradores} en borrador)`);
 if (avisos.length) console.log(`\nAvisos (${avisos.length}):\n  - ` + avisos.join("\n  - "));

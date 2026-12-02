@@ -1,5 +1,5 @@
 import "./estilos.css";
-import { capas, porId } from "./datos";
+import { capas, eventosDeRecorrido, porId, recorridos } from "./datos";
 import { crearLinea, RANGO_TOTAL, type Estado } from "./linea";
 import { fichaVacia, mostrarFicha } from "./ficha";
 
@@ -7,6 +7,7 @@ const estado: Estado = {
   visibles: new Set(capas.map((c) => c.id)),
   vista: [...RANGO_TOTAL],
   seleccionado: null,
+  resaltados: null,
 };
 
 const svg = document.querySelector<SVGSVGElement>("#linea")!;
@@ -48,6 +49,18 @@ contCapas.addEventListener("click", (ev) => {
     estado.visibles.delete(id);
   } else estado.visibles.add(id);
   sincronizarBotones();
+  linea.dibujar();
+});
+
+const selRecorrido = document.querySelector<HTMLSelectElement>("#recorrido")!;
+const cuentaRecorrido = document.querySelector<HTMLElement>("#recorrido-cuenta")!;
+for (const r of recorridos) selRecorrido.add(new Option(r.nombre, r.id));
+
+selRecorrido.addEventListener("change", () => {
+  const id = selRecorrido.value;
+  estado.resaltados = id ? eventosDeRecorrido(id) : null;
+  const n = estado.resaltados?.size ?? 0;
+  cuentaRecorrido.textContent = id ? `${n} ${n === 1 ? "hecho" : "hechos"}` : "";
   linea.dibujar();
 });
 
