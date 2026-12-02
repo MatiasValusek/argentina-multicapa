@@ -10,7 +10,7 @@ Vite + TypeScript, sin frameworks. `npm run dev` (local), `npm run validar` (dat
 - `data/periodos.json`: bandas de fondo por capa.
 - `data/eventos/<capa>.json`: un archivo por capa. Formato completo en `CONTRIBUTING.md`.
 - `data/etiquetas.json`: lista cerrada de etiquetas. El validador falla si un evento usa otra.
-- `data/etapas.json`: botones de salto por etapa (1930–1955 … 2001–2010). Junto con períodos y eventos definen el rango total de la línea (`RANGO_TOTAL` en `src/datos.ts`): no hay fechas fijas en el código. Para extender la línea, agregar una etapa.: temas del selector "Recorrido" (id, nombre, etiquetas). Resalta en todas las capas los eventos con esas etiquetas; el validador exige que cada etiqueta exista.
+- `data/etapas.json`: etapas de la historia (1930–1955 … 2001–2010). Junto con períodos y eventos definen el rango total de la línea (`RANGO_TOTAL` en `src/datos.ts`): no hay fechas fijas en el código. Para extender la línea, agregar una etapa.: temas del selector "Recorrido" (id, nombre, etiquetas). Resalta en todas las capas los eventos con esas etiquetas; el validador exige que cada etiqueta exista.
 - `src/linea.ts` dibujo SVG y zoom · `src/ficha.ts` panel de ficha · `src/datos.ts` carga y fechas.
 
 Para sumar una capa: agregarla en `capas.json`, crear `data/eventos/<id>.json`, sus períodos en `periodos.json`, y cruces de ida y vuelta con eventos de otras capas. No hace falta tocar código.

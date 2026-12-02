@@ -48,7 +48,6 @@ button:focus-visible, .ev:focus-visible { outline: 2px solid #378add; outline-of
 .ev { cursor: pointer; }
 .ev:hover circle { r: 8; }
 .ev:hover rect { fill-opacity: 0.3; }
-.etapa { font-size: 13px; padding: 6px 10px; font-variant-numeric: tabular-nums; }
 .recorrido { align-items: center; font-size: 14px; }
 .recorrido label { color: var(--texto-2); }
 .recorrido select { font: inherit; color: inherit; background: var(--superficie); border: 1px solid var(--borde-fuerte); border-radius: 8px; padding: 5px 8px; cursor: pointer; }

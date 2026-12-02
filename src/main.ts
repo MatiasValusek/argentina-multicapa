@@ -1,5 +1,5 @@
 import "./estilos.css";
-import { anioDecimal, capas, etapas, eventosDeRecorrido, porId, recorridos } from "./datos";
+import { capas, eventosDeRecorrido, porId, recorridos } from "./datos";
 import { crearLinea, RANGO_TOTAL, type Estado } from "./linea";
 import { fichaVacia, mostrarFicha } from "./ficha";
 
@@ -52,17 +52,7 @@ contCapas.addEventListener("click", (ev) => {
   linea.dibujar();
 });
 
-const contEtapas = document.querySelector<HTMLElement>("#etapas")!;
-contEtapas.innerHTML = etapas
-  .map((e) => `<button class="etapa" data-etapa="${e.id}" title="Ver ${e.nombre}">${e.nombre}</button>`)
-  .join("");
-contEtapas.addEventListener("click", (ev) => {
-  const b = (ev.target as Element).closest<HTMLButtonElement>(".etapa");
-  const e = etapas.find((x) => x.id === b?.dataset.etapa);
-  if (e) linea.irA(anioDecimal(e.inicio, "inicio"), anioDecimal(e.fin, "inicio"));
-});
-
-const selRecorrido =document.querySelector<HTMLSelectElement>("#recorrido")!;
+const selRecorrido = document.querySelector<HTMLSelectElement>("#recorrido")!;
 const cuentaRecorrido = document.querySelector<HTMLElement>("#recorrido-cuenta")!;
 for (const r of recorridos) selRecorrido.add(new Option(r.nombre, r.id));
 

@@ -36,7 +36,7 @@ export interface Recorrido {
   etiquetas: string[];
 }
 
-/** Tramo de la historia con botón de salto en la cabecera. Las etapas definen también el rango total de la línea. */
+/** Tramo de la historia. Las etapas definen el rango total de la línea. */
 export interface Etapa {
   id: string;
   nombre: string;

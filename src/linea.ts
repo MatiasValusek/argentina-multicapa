@@ -229,8 +229,6 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
     dibujar,
     zoomCentro: (factor: number) => zoom(factor, (estado.vista[0] + estado.vista[1]) / 2),
     verTodo: () => { estado.vista = [...RANGO_TOTAL]; dibujar(); },
-    /** Muestra de inicio a fin (años decimales), con medio año de margen antes y el año final completo. */
-    irA: (inicio: number, fin: number) => mover(inicio - 0.5, Math.min(Math.max(fin - inicio + 1.5, SPAN_MIN), RANGO_TOTAL[1] - RANGO_TOTAL[0])),
     enfocar: (id: string) => {
       const e = eventos.find((ev) => ev.id === id);
       if (!e) return;
