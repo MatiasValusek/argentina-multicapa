@@ -32,7 +32,7 @@ Regla de oro: **nadie marca como `revisado` un evento que cargó él mismo.** Si
 
 | Campo | Obligatorio | Qué va |
 | --- | --- | --- |
-| `id` | sí | Minúsculas, números y guiones. Único en todo el proyecto. No se cambia una vez publicado, porque rompe los enlaces. |
+| `id` | sí | Minúsculas, números y guiones. Único en todo el proyecto. Evitá cambiarlo una vez publicado: rompe los enlaces. Si hay que borrarlo o renombrarlo, ver "Ids borrados o renombrados". |
 | `capa` | sí | `mundo`, `politica`, `economia`, `sociedad`, `territorio` o `actores` (ver `data/capas.json`). |
 | `fecha` | sí | `AAAA`, `AAAA-MM` o `AAAA-MM-DD`. Usá solo la precisión que de verdad conocés. |
 | `fecha_fin` | no | Para procesos y para actores (barras). |
@@ -54,6 +54,16 @@ Las etiquetas marcan temas que cruzan capas (mujeres, pueblos originarios, viole
 - `violencia política` va en todo hecho de violencia o persecución por motivos políticos, de cualquier signo: golpes, bombardeos, masacres, asesinatos políticos, represión.
 - ¿Falta un tema? Agregalo a `data/etiquetas.json` con su descripción en el mismo pull request, y aplicalo a todos los eventos que correspondan, no solo al nuevo. El validador avisa si una etiqueta de la lista no la usa ningún evento.
 - Los recorridos (`data/recorridos.json`) agrupan etiquetas de esa misma lista.
+
+## Ids borrados o renombrados
+
+Cada evento tiene un enlace propio (`/#id`) que puede estar compartido en redes, apuntes o trabajos. Si borrás un evento o le cambiás el `id`:
+
+1. Agregá el id viejo al mapa `IDS_VIEJOS` de `src/main.ts`, apuntando al evento que mejor lo reemplace (el renombrado, o el más cercano si se borró). Ejemplo: `peron: "elecciones-1946"`.
+2. No reutilices nunca un id viejo para otro evento.
+3. Revisá que el destino exista: si después se borra ese evento, actualizá también el mapa.
+
+Así, quien abra un enlace viejo ve la ficha nueva y la barra de direcciones pasa al id actual.
 
 ## Criterios editoriales
 

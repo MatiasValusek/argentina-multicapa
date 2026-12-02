@@ -68,7 +68,20 @@ document.querySelector("#zoom-mas")!.addEventListener("click", () => linea.zoomC
 document.querySelector("#zoom-menos")!.addEventListener("click", () => linea.zoomCentro(1 / 0.7));
 document.querySelector("#zoom-reset")!.addEventListener("click", () => linea.verTodo());
 
-const inicial = decodeURIComponent(location.hash.slice(1));
+/**
+ * Ids que ya no existen → id que los reemplaza, para que los enlaces compartidos (/#id) sigan andando.
+ * Al borrar o renombrar un evento, agregar su id acá (ver CONTRIBUTING.md).
+ */
+const IDS_VIEJOS: Record<string, string> = {
+  peron: "elecciones-1946",
+  justo: "justo-1932",
+  uriburu: "golpe-1930",
+  "ortiz-castillo": "golpe-1943",
+};
+
+const pedido = decodeURIComponent(location.hash.slice(1));
+// seleccionar() reemplaza el hash por el id nuevo.
+const inicial = Object.hasOwn(IDS_VIEJOS, pedido) ? IDS_VIEJOS[pedido] : pedido;
 if (inicial && porId.has(inicial)) seleccionar(inicial);
 else {
   fichaVacia(ficha);
