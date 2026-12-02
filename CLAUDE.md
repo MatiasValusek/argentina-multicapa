@@ -24,4 +24,4 @@ Para sumar una capa: agregarla en `capas.json`, crear `data/eventos/<id>.json`, 
 - Máximo 5 o 6 capas. Temas transversales (mujeres, pueblos originarios, violencia política) van como etiquetas, no como capas.
 
 ## Estado
-Tramo piloto 1930–1955, 44 eventos en borrador. Seis capas: el tope está alcanzado; cultura y medios entraría solo reemplazando otra o como etiqueta. Ver `docs/hoja-de-ruta.md`.
+Tramo piloto 1930–1955, 51 eventos en borrador. Seis capas: el tope está alcanzado; cultura y medios entraría solo reemplazando otra o como etiqueta. Ver `docs/hoja-de-ruta.md`.

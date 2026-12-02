@@ -5,7 +5,7 @@
     "fecha": "1933-05-01",
     "titulo": "Pacto Roca-Runciman",
     "resumen": "Garantiza una cuota de carne argentina en el mercado británico a cambio de concesiones a capitales británicos.",
-    "cruces": ["justo-1932", "justo", "ottawa-1932", "vialidad-1932"],
+    "cruces": ["justo-1932", "justo", "ottawa-1932", "vialidad-1932", "bordabehere-1935"],
     "debates": [
       "Lisandro de la Torre lo denunció en el Senado; en ese debate fue asesinado el senador Bordabehere (1935).",
       "¿Entreguismo o pragmatismo frente al cierre del comercio mundial tras la conferencia de Ottawa (1932)?"
@@ -83,6 +83,21 @@
     ],
     "fuentes": [],
     "etiquetas": ["crisis económica", "agro", "peronismo"],
+    "estado": "borrador"
+  },
+  {
+    "id": "contratos-california",
+    "capa": "economia",
+    "fecha": "1955-04",
+    "titulo": "Contrato con la California",
+    "resumen": "El gobierno firma con la Compañía California Argentina de Petróleo, filial de la Standard Oil de California, un contrato de exploración y explotación en Santa Cruz y lo envía al Congreso, que no llega a aprobarlo antes del golpe de septiembre.",
+    "cruces": ["constitucion-1949", "tercera-posicion", "golpe-1955"],
+    "debates": [
+      "¿Pragmatismo ante el déficit energético y la falta de divisas, o contradicción con el artículo 40 de la Constitución de 1949, que declaraba los yacimientos propiedad de la Nación? Arturo Frondizi, desde la oposición, fue uno de sus críticos.",
+      "Algunos autores lo leen como parte del giro hacia el capital extranjero iniciado con el Plan de Emergencia de 1952."
+    ],
+    "fuentes": [],
+    "etiquetas": ["Estados Unidos", "Estado en la economía", "peronismo"],
     "estado": "borrador"
   }
 ]

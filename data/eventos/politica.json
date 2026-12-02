@@ -5,7 +5,7 @@
     "fecha": "1930-09-06",
     "titulo": "Golpe de 1930",
     "resumen": "Uriburu derroca a Yrigoyen. Es el primer golpe de Estado exitoso del siglo XX. Días después la Corte Suprema lo convalida con la doctrina de los gobiernos de facto.",
-    "cruces": ["cgt-1930", "uriburu", "crack-1929"],
+    "cruces": ["cgt-1930", "uriburu", "crack-1929", "ley-residencia-1930"],
     "debates": [
       "¿Causa económica (el impacto del crack del 29) o crisis de legitimidad del segundo yrigoyenismo?",
       "Dentro del golpe convivieron dos proyectos: el nacionalismo católico y corporativista de Uriburu y el liberalismo conservador que terminó imponiéndose con Justo."
@@ -77,7 +77,7 @@
     "fecha": "1949-03-11",
     "titulo": "Reforma constitucional de 1949",
     "resumen": "Incorpora derechos del trabajador, la familia y la ancianidad, la función social de la propiedad y la propiedad estatal de los recursos naturales. Habilita la reelección presidencial.",
-    "cruces": ["gratuidad-universitaria", "independencia-economica", "provincias-chaco-lapampa"],
+    "cruces": ["gratuidad-universitaria", "independencia-economica", "provincias-chaco-lapampa", "contratos-california"],
     "debates": [
       "Se cuestionó la validez del procedimiento de convocatoria.",
       "Fue derogada por proclama militar en 1956; el artículo 14 bis de 1957 recuperó parte de los derechos sociales."
@@ -106,12 +106,88 @@
     "fecha": "1955-09-16",
     "titulo": "Golpe de 1955",
     "resumen": "La autodenominada Revolución Libertadora derroca a Perón. Gobiernan Lonardi y después Aramburu. Siguen 18 años de proscripción del peronismo.",
-    "cruces": ["bombardeo-1955", "peron", "provincializacion-1955"],
+    "cruces": ["bombardeo-1955", "peron", "provincializacion-1955", "contratos-california"],
     "debates": [
       "¿Restauración democrática o dictadura? Las dos lecturas persisten en la historiografía y en la memoria política."
     ],
     "fuentes": [],
     "etiquetas": ["golpes de Estado", "violencia política", "Fuerzas Armadas", "derechos políticos"],
+    "estado": "borrador"
+  },
+  {
+    "id": "bordabehere-1935",
+    "capa": "politica",
+    "fecha": "1935-07-23",
+    "titulo": "Asesinato de Bordabehere",
+    "resumen": "Durante el debate en el Senado sobre el comercio de carnes impulsado por Lisandro de la Torre, Ramón Valdez Cora dispara en el recinto y mata al senador electo por Santa Fe Enzo Bordabehere, del Partido Demócrata Progresista.",
+    "cruces": ["roca-runciman", "justo"],
+    "debates": [
+      "¿Ataque dirigido contra De la Torre para frenar su denuncia sobre los frigoríficos y el Pacto Roca-Runciman, o episodio aislado? Para buena parte de la historiografía, se volvió el símbolo de la llamada 'Década infame'.",
+      "El debate de las carnes expuso la relación entre el gobierno, los frigoríficos de capital británico y estadounidense y los grandes invernadores."
+    ],
+    "fuentes": [],
+    "etiquetas": ["violencia política", "agro", "Reino Unido"],
+    "estado": "borrador"
+  },
+  {
+    "id": "partido-laborista",
+    "capa": "politica",
+    "fecha": "1945-10",
+    "fecha_fin": "1946-05",
+    "titulo": "Cipriano Reyes y el laborismo",
+    "resumen": "Dirigentes sindicales, entre ellos Cipriano Reyes y Luis Gay, fundan el Partido Laborista, que lleva la candidatura de Perón en 1946. En mayo de 1946 Perón ordena disolverlo para crear un partido único; Reyes se niega, en 1948 es detenido acusado de conspirar y queda preso hasta 1955.",
+    "cruces": ["peron", "secretaria-trabajo"],
+    "debates": [
+      "Para autores como Juan Carlos Torre, el laborismo expresaba una 'vieja guardia sindical' con proyecto propio, que Perón subordinó para asegurar su liderazgo.",
+      "La prisión de Reyes es uno de los casos citados sobre la persecución a opositores durante el peronismo, incluidos los surgidos de sus propias filas."
+    ],
+    "fuentes": [],
+    "etiquetas": ["movimiento obrero", "peronismo", "violencia política"],
+    "estado": "borrador"
+  },
+  {
+    "id": "partido-peronista-femenino",
+    "capa": "politica",
+    "fecha": "1949-07",
+    "titulo": "Partido Peronista Femenino",
+    "resumen": "Se crea el Partido Peronista Femenino, presidido por Eva Perón, con unidades básicas propias en todo el país. En las elecciones de 1951 lleva a las primeras mujeres al Congreso.",
+    "cruces": ["eva-peron", "voto-femenino", "votantes-1951"],
+    "debates": [
+      "¿Herramienta de participación política autónoma de las mujeres o estructura de movilización subordinada al liderazgo de Perón y Eva? Los estudios de historia de las mujeres, como los de Carolina Barry, muestran las dos dimensiones."
+    ],
+    "fuentes": [],
+    "etiquetas": ["mujeres", "peronismo", "derechos políticos"],
+    "estado": "borrador"
+  },
+  {
+    "id": "expropiacion-la-prensa",
+    "capa": "politica",
+    "fecha": "1951-04",
+    "titulo": "Expropiación de La Prensa",
+    "resumen": "Tras un conflicto con el sindicato de vendedores de diarios que paraliza al diario desde enero, el Congreso expropia La Prensa, de la familia Gainza Paz, y el diario pasa a la CGT. Vuelve a sus dueños después del golpe de 1955.",
+    "cruces": ["votantes-1951", "peron", "cgt-1930"],
+    "debates": [
+      "Para la oposición y para la prensa internacional fue un caso de censura; el gobierno lo presentó como una respuesta a un diario que representaba intereses oligárquicos y extranjeros.",
+      "Se inscribe en un proceso más amplio de control de medios durante el peronismo, junto con la compra de diarios y radios por empresarios cercanos al gobierno y la Comisión Visca."
+    ],
+    "fuentes": [],
+    "etiquetas": ["libertad de expresión", "peronismo", "movimiento obrero"],
+    "estado": "borrador"
+  },
+  {
+    "id": "conflicto-iglesia",
+    "capa": "politica",
+    "fecha": "1954-11",
+    "fecha_fin": "1955-06",
+    "titulo": "Conflicto con la Iglesia",
+    "resumen": "El gobierno enfrenta a la jerarquía católica: sanciona el divorcio, suprime la enseñanza religiosa en las escuelas y convoca a una reforma para separar la Iglesia del Estado. La procesión de Corpus Christi del 11 de junio de 1955 se convierte en una marcha opositora, y tras el bombardeo del 16 de junio se incendian iglesias en Buenos Aires.",
+    "cruces": ["divorcio-1954", "peron"],
+    "debates": [
+      "¿Por qué un gobierno que había incorporado la enseñanza religiosa en 1947 rompe con la Iglesia? Las explicaciones van desde la competencia por organizar a la juventud y a los trabajadores hasta la lectura de que la Iglesia se había vuelto el refugio de la oposición.",
+      "La responsabilidad por la quema de iglesias sigue discutida: se atribuyó a grupos peronistas y también se habló de provocadores."
+    ],
+    "fuentes": [],
+    "etiquetas": ["Iglesia", "peronismo", "violencia política", "educación"],
     "estado": "borrador"
   }
 ]
