@@ -1,5 +1,6 @@
-import type { Capa, Evento, Periodo, Recorrido } from "./tipos";
+import type { Capa, Etapa, Evento, Periodo, Recorrido } from "./tipos";
 import capasJson from "../data/capas.json";
+import etapasJson from "../data/etapas.json";
 import periodosJson from "../data/periodos.json";
 import recorridosJson from "../data/recorridos.json";
 
@@ -11,6 +12,7 @@ export const eventos: Evento[] = Object.values(archivos).flat();
 export const porId = new Map(eventos.map((e) => [e.id, e]));
 export const capaPorId = new Map(capas.map((c) => [c.id, c]));
 export const recorridos = recorridosJson as Recorrido[];
+export const etapas = etapasJson as Etapa[];
 
 /** Ids de los eventos que tienen alguna etiqueta del recorrido. */
 export function eventosDeRecorrido(id: string): Set<string> {
@@ -33,6 +35,24 @@ export function anioDecimal(fecha: string, modo: "inicio" | "medio" = "medio"): 
   if (!d) return a + (diaInicioMes + (modo === "medio" ? DIAS_MES[m - 1] / 2 : 0)) / 365;
   return a + (diaInicioMes + d - 1) / 365;
 }
+
+/**
+ * Rango total de la línea en años decimales: de lo más temprano a lo más tardío
+ * entre etapas, períodos y eventos, con medio año de margen a cada lado.
+ */
+export const RANGO_TOTAL: [number, number] = (() => {
+  const inicios = [
+    ...etapas.map((e) => anioDecimal(e.inicio, "inicio")),
+    ...periodos.map((p) => anioDecimal(p.inicio, "inicio")),
+    ...eventos.map((e) => anioDecimal(e.fecha, "inicio")),
+  ];
+  const fines = [
+    ...etapas.map((e) => anioDecimal(e.fin, "inicio")),
+    ...periodos.map((p) => anioDecimal(p.fin, "inicio")),
+    ...eventos.map((e) => anioDecimal(e.fecha_fin ?? e.fecha, "medio")),
+  ];
+  return [Math.floor(Math.min(...inicios)) - 0.5, Math.ceil(Math.max(...fines)) + 0.5];
+})();
 
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
 

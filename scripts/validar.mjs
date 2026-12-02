@@ -75,6 +75,13 @@ for (const r of leer("recorridos.json")) {
   }
 }
 
+for (const e of leer("etapas.json")) {
+  const donde = `etapas.json → ${e.id ?? "(sin id)"}`;
+  if (!e.id || !e.nombre) errores.push(`${donde}: necesita id y nombre`);
+  if (!FECHA.test(e.inicio ?? "") || !FECHA.test(e.fin ?? "")) errores.push(`${donde}: fechas inválidas`);
+  else if (e.fin <= e.inicio) errores.push(`${donde}: fin debe ser posterior a inicio`);
+}
+
 const borradores = eventos.filter((e) => e.estado !== "revisado").length;
 console.log(`Eventos: ${eventos.length} (${eventos.length - borradores} revisados, ${borradores} en borrador)`);
 if (avisos.length) console.log(`\nAvisos (${avisos.length}):\n  - ` + avisos.join("\n  - "));

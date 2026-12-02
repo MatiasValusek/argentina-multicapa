@@ -1,7 +1,7 @@
-import { anioDecimal, capas, eventos, periodos } from "./datos";
+import { anioDecimal, capas, eventos, periodos, RANGO_TOTAL } from "./datos";
 import type { Evento } from "./tipos";
 
-export const RANGO_TOTAL: [number, number] = [1929.5, 1956.5];
+export { RANGO_TOTAL };
 const SPAN_MIN = 2;
 const colEtiqueta = (w: number) => (w < 600 ? 92 : 132);
 const MARGEN_DER = 16;
@@ -89,7 +89,7 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
 
     let eje = "";
     const span = v1 - v0;
-    const paso = span > 18 ? 5 : span > 7 ? 2 : 1;
+    const paso = span > 45 ? 10 : span > 18 ? 5 : span > 7 ? 2 : 1;
     for (let a = Math.ceil(v0 / paso) * paso; a <= v1; a += paso) {
       const xa = x(a);
       if (xa < COL_ETIQUETA - 1) continue;
@@ -229,6 +229,8 @@ export function crearLinea(svg: SVGSVGElement, estado: Estado, alSeleccionar: (i
     dibujar,
     zoomCentro: (factor: number) => zoom(factor, (estado.vista[0] + estado.vista[1]) / 2),
     verTodo: () => { estado.vista = [...RANGO_TOTAL]; dibujar(); },
+    /** Muestra de inicio a fin (años decimales), con medio año de margen antes y el año final completo. */
+    irA: (inicio: number, fin: number) => mover(inicio - 0.5, Math.min(Math.max(fin - inicio + 1.5, SPAN_MIN), RANGO_TOTAL[1] - RANGO_TOTAL[0])),
     enfocar: (id: string) => {
       const e = eventos.find((ev) => ev.id === id);
       if (!e) return;
