@@ -10,5 +10,7 @@
   { "capa": "economia", "inicio": "1939-09", "fin": "1946", "nombre": "Guerra y sustitución de importaciones" },
   { "capa": "economia", "inicio": "1946", "fin": "1949-06", "nombre": "Redistribución y estatización" },
   { "capa": "economia", "inicio": "1949-06", "fin": "1955-12", "nombre": "Crisis y ajuste" },
-  { "capa": "sociedad", "inicio": "1935", "fin": "1955-12", "nombre": "Migraciones internas del interior a las ciudades" }
+  { "capa": "sociedad", "inicio": "1935", "fin": "1955-12", "nombre": "Migraciones internas del interior a las ciudades" },
+  { "capa": "territorio", "inicio": "1930", "fin": "1951-08", "nombre": "Territorios nacionales sin rango de provincia" },
+  { "capa": "territorio", "inicio": "1951-08", "fin": "1955-12", "nombre": "Provincialización de los territorios" }
 ]

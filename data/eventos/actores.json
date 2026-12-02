@@ -49,7 +49,7 @@
     "fila": 0,
     "titulo": "Juan Domingo Perón",
     "resumen": "Secretario de Trabajo, vicepresidente y presidente en dos mandatos consecutivos.",
-    "cruces": ["secretaria-trabajo", "17-octubre-1945", "elecciones-1946", "golpe-1955"],
+    "cruces": ["secretaria-trabajo", "17-octubre-1945", "elecciones-1946", "golpe-1955", "terremoto-san-juan", "provincia-misiones"],
     "debates": [
       "Es la figura más disputada del siglo XX argentino. Una ficha completa tiene que mostrar los derechos sociales y también la persecución opositora, la censura y el culto a la personalidad."
     ],
@@ -79,7 +79,7 @@
     "fila": 1,
     "titulo": "Eva Perón",
     "resumen": "Fundación Eva Perón, Partido Peronista Femenino e impulso del voto femenino. Muere el 26 de julio de 1952.",
-    "cruces": ["voto-femenino", "votantes-1951", "17-octubre-1945"],
+    "cruces": ["voto-femenino", "votantes-1951", "17-octubre-1945", "terremoto-san-juan", "provincias-chaco-lapampa"],
     "debates": [
       "Dos lecturas enfrentadas: abanderada de los humildes o figura del clientelismo y del culto personal."
     ],

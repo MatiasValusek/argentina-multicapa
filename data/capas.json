@@ -3,5 +3,6 @@
   { "id": "politica", "nombre": "Política", "color": "#534AB7", "descripcion": "Gobiernos, regímenes, golpes, elecciones y conflictos por el poder." },
   { "id": "economia", "nombre": "Economía", "color": "#0F6E56", "descripcion": "Modelos económicos, políticas públicas, comercio exterior y crisis." },
   { "id": "sociedad", "nombre": "Sociedad y derechos", "color": "#993C1D", "descripcion": "Derechos conquistados y vulnerados, movimientos sociales, violencia estatal y vida cotidiana." },
+  { "id": "territorio", "nombre": "Territorio", "color": "#8A6A12", "descripcion": "El mapa del país: provincias y territorios nacionales, migraciones internas, urbanización e infraestructura." },
   { "id": "actores", "nombre": "Actores", "color": "#5F5E5A", "descripcion": "Personas y colectivos que protagonizaron los procesos, con sus luces y sombras." }
 ]

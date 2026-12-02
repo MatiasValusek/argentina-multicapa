@@ -8,9 +8,10 @@
 - [x] Validador de datos.
 - [x] Tramo 1930–1955 en borrador (28 eventos).
 - [x] Capa Mundo: contexto internacional, con 8 eventos conectados a las demás capas.
+- [x] Capa Territorio: provincialización, migraciones internas y urbanización, con 8 eventos conectados a las demás capas.
 
 ## Etapa 2 · Contenido serio del tramo piloto
-- [ ] Cargar fuentes en los 36 eventos y pasarlos a `revisado` (revisión cruzada).
+- [ ] Cargar fuentes en los 44 eventos y pasarlos a `revisado` (revisión cruzada).
 - [ ] Sumar eventos que faltan: aplicación de la Ley de Residencia contra militantes obreros, asesinato de Bordabehere, Cipriano Reyes y el Partido Laborista, expropiación de La Prensa, conflicto con la Iglesia, contratos petroleros de 1955.
 - [ ] Decidir si el tramo piloto se extiende para atrás (1880–1930) o para adelante (1955–1983).
 
@@ -21,7 +22,7 @@
 ## Etapa 4 · Producto
 - [ ] Buscador y filtro por etiquetas.
 - [ ] Modo "relato": recorridos guiados (por ejemplo, "Los derechos de las mujeres", "Deuda externa").
-- [ ] Capas nuevas: territorio, cultura y medios (tope de 5 o 6 capas visibles).
+- [ ] Capa nueva: cultura y medios (tope de 5 o 6 capas visibles).
 - [ ] Recorridos por etiqueta: elegir un tema (mujeres, pueblos originarios, violencia política) e iluminar sus hechos en todas las capas.
 - [ ] Publicación (GitHub Pages o Netlify) y dominio propio.
 

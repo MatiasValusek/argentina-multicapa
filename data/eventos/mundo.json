@@ -5,7 +5,7 @@
     "fecha": "1929-10-29",
     "titulo": "Crack de Wall Street",
     "resumen": "Se derrumba la bolsa de Nueva York y empieza la Gran Depresión. Caen los precios y los volúmenes del comercio mundial, y con ellos las exportaciones agropecuarias argentinas.",
-    "cruces": ["golpe-1930", "bcra-1935"],
+    "cruces": ["golpe-1930", "bcra-1935", "villa-desocupacion"],
     "debates": [
       "¿La crisis llegó de afuera o expuso el agotamiento de un modelo agroexportador que ya mostraba límites desde la Primera Guerra?"
     ],

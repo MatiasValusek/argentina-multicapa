@@ -1,0 +1,120 @@
+[
+  {
+    "id": "villa-desocupacion",
+    "capa": "territorio",
+    "fecha": "1932",
+    "titulo": "Villa Desocupación",
+    "resumen": "En plena crisis, trabajadores sin empleo levantan casillas en terrenos de Puerto Nuevo, en la ciudad de Buenos Aires. El asentamiento es conocido como Villa Desocupación y es uno de los antecedentes de las villas porteñas.",
+    "cruces": ["crack-1929", "justo-1932"],
+    "debates": [
+      "¿Fenómeno transitorio de la crisis o primer indicio de un déficit de vivienda urbana que el Estado no iba a resolver en las décadas siguientes?"
+    ],
+    "fuentes": [],
+    "etiquetas": ["urbanización", "vivienda", "crisis"],
+    "estado": "borrador"
+  },
+  {
+    "id": "vialidad-1932",
+    "capa": "territorio",
+    "fecha": "1932",
+    "titulo": "Vialidad Nacional",
+    "resumen": "La Ley 11.658 crea la Dirección Nacional de Vialidad y un fondo para construir caminos. La red de rutas empieza a conectar regiones que hasta entonces dependían del trazado ferroviario, orientado hacia los puertos.",
+    "cruces": ["justo-1932", "roca-runciman"],
+    "debates": [
+      "Para algunos autores, el camino y el camión abrieron una competencia con los ferrocarriles británicos que el Pacto Roca-Runciman y la coordinación de transportes intentaron limitar.",
+      "¿Integración del territorio o refuerzo de la centralidad de Buenos Aires, hacia donde seguían convergiendo las rutas?"
+    ],
+    "fuentes": [],
+    "etiquetas": ["transporte", "obra pública", "rutas"],
+    "estado": "borrador"
+  },
+  {
+    "id": "migraciones-internas",
+    "capa": "territorio",
+    "fecha": "1935",
+    "fecha_fin": "1955",
+    "titulo": "Migraciones internas",
+    "resumen": "Familias del interior rural se trasladan hacia el Gran Buenos Aires, Rosario y Córdoba, atraídas por el empleo industrial. Crecen los partidos del conurbano y cambia la composición de la clase trabajadora urbana.",
+    "cruces": ["plan-pinedo", "secretaria-trabajo", "17-octubre-1945"],
+    "debates": [
+      "Gino Germani vio en los migrantes recientes, sin experiencia sindical previa, la base del peronismo; Murmis y Portantiero discutieron esa tesis y subrayaron el papel de los obreros con trayectoria sindical.",
+      "¿Expulsión por la crisis del agro o atracción de la industria? Los estudios regionales muestran pesos distintos según la provincia de origen."
+    ],
+    "fuentes": [],
+    "etiquetas": ["migraciones", "urbanización", "conurbano"],
+    "estado": "borrador"
+  },
+  {
+    "id": "terremoto-san-juan",
+    "capa": "territorio",
+    "fecha": "1944-01-15",
+    "titulo": "Terremoto de San Juan",
+    "resumen": "Un terremoto destruye gran parte de la ciudad de San Juan. El gobierno militar organiza la asistencia y una colecta nacional, y la reconstrucción abre un debate sobre cómo y dónde rehacer la ciudad.",
+    "cruces": ["peron", "eva-peron"],
+    "debates": [
+      "La colecta organizada por la Secretaría de Trabajo dio visibilidad pública a Perón; ahí conoció a Eva Duarte. Se discute cuánto pesó el episodio en la construcción de su liderazgo.",
+      "La reconstrucción se demoró años, entre proyectos urbanísticos en disputa y conflictos entre Nación y provincia."
+    ],
+    "fuentes": [],
+    "etiquetas": ["catástrofe", "urbanismo", "Cuyo"],
+    "estado": "borrador"
+  },
+  {
+    "id": "censo-1947",
+    "capa": "territorio",
+    "fecha": "1947-05",
+    "titulo": "Cuarto Censo Nacional",
+    "resumen": "Primer censo nacional desde 1914. Registra que la mayoría de la población vive en ciudades y el peso creciente del área metropolitana de Buenos Aires.",
+    "cruces": ["independencia-economica", "voto-femenino"],
+    "debates": [
+      "Fue a la vez una herramienta de planificación del Primer Plan Quinquenal y una fuente que todavía usan los estudios sobre migración interna y urbanización."
+    ],
+    "fuentes": [],
+    "etiquetas": ["censo", "población", "urbanización"],
+    "estado": "borrador"
+  },
+  {
+    "id": "provincias-chaco-lapampa",
+    "capa": "territorio",
+    "fecha": "1951-08",
+    "titulo": "Chaco y La Pampa, provincias",
+    "resumen": "La Ley 14.037 convierte los territorios nacionales de Chaco y La Pampa en provincias, que pasan a llamarse Presidente Perón y Eva Perón. Sus habitantes adquieren el derecho a elegir gobernador y legisladores nacionales.",
+    "cruces": ["constitucion-1949", "eva-peron", "votantes-1951"],
+    "debates": [
+      "¿Reparación de una ciudadanía recortada desde 1884 o ampliación de la base electoral del oficialismo? Los nombres de las provincias alimentan la segunda lectura.",
+      "Sus primeras constituciones provinciales siguieron el modelo de la de 1949 y quedaron sin efecto tras el golpe de 1955."
+    ],
+    "fuentes": [],
+    "etiquetas": ["provincialización", "territorios nacionales", "derechos políticos"],
+    "estado": "borrador"
+  },
+  {
+    "id": "provincia-misiones",
+    "capa": "territorio",
+    "fecha": "1953-12",
+    "titulo": "Misiones, provincia",
+    "resumen": "La Ley 14.294 convierte el territorio nacional de Misiones en provincia.",
+    "cruces": ["peron"],
+    "debates": [
+      "Se discute el peso de la frontera con Brasil y Paraguay y de la economía yerbatera en la decisión de provincializar Misiones antes que los territorios patagónicos."
+    ],
+    "fuentes": [],
+    "etiquetas": ["provincialización", "territorios nacionales", "frontera"],
+    "estado": "borrador"
+  },
+  {
+    "id": "provincializacion-1955",
+    "capa": "territorio",
+    "fecha": "1955-06",
+    "titulo": "Provincias patagónicas y Formosa",
+    "resumen": "La Ley 14.408 provincializa Formosa, Neuquén, Río Negro, Chubut y Santa Cruz. Tierra del Fuego sigue como territorio nacional. La organización de las nuevas provincias queda en suspenso con el golpe de septiembre.",
+    "cruces": ["golpe-1955", "rincon-bomba"],
+    "debates": [
+      "¿Culminación de un proceso de integración territorial o decisión apurada de un gobierno en crisis? Las nuevas provincias recién eligieron autoridades después de 1955.",
+      "Para los pueblos originarios de Formosa y la Patagonia, la provincialización no revirtió el despojo de tierras de las décadas anteriores."
+    ],
+    "fuentes": [],
+    "etiquetas": ["provincialización", "territorios nacionales", "Patagonia", "pueblos originarios"],
+    "estado": "borrador"
+  }
+]

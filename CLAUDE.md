@@ -1,6 +1,6 @@
 # Argentina multicapa
 
-Línea de tiempo interactiva de la historia argentina en capas paralelas (mundo, política, economía, sociedad y derechos, actores). Publicada en https://argentina-multicapa.vercel.app; cada push a `main` redeploya solo en Vercel.
+Línea de tiempo interactiva de la historia argentina en capas paralelas (mundo, política, economía, sociedad y derechos, territorio, actores). Publicada en https://argentina-multicapa.vercel.app; cada push a `main` redeploya solo en Vercel.
 
 ## Stack
 Vite + TypeScript, sin frameworks. `npm run dev` (local), `npm run validar` (datos), `npm run build` (valida + tipos + build). Correr `npm run validar` después de tocar cualquier JSON.
@@ -22,4 +22,4 @@ Para sumar una capa: agregarla en `capas.json`, crear `data/eventos/<id>.json`, 
 - Máximo 5 o 6 capas. Temas transversales (mujeres, pueblos originarios, violencia política) van como etiquetas, no como capas.
 
 ## Estado
-Tramo piloto 1930–1955, 36 eventos en borrador. Próximas capas candidatas: territorio, cultura y medios. Ver `docs/hoja-de-ruta.md`.
+Tramo piloto 1930–1955, 44 eventos en borrador. Seis capas: el tope está alcanzado; cultura y medios entraría solo reemplazando otra o como etiqueta. Ver `docs/hoja-de-ruta.md`.

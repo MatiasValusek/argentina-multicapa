@@ -19,7 +19,7 @@
     "fecha": "1943-11",
     "titulo": "Secretaría de Trabajo y Previsión",
     "resumen": "Perón la dirige y la convierte en la base de su alianza con los sindicatos: convenios colectivos, tribunales del trabajo y jubilaciones.",
-    "cruces": ["17-octubre-1945", "peron"],
+    "cruces": ["17-octubre-1945", "peron", "migraciones-internas"],
     "debates": [
       "¿Reconocimiento de derechos o cooptación del movimiento obrero? Probablemente las dos cosas."
     ],
@@ -47,7 +47,7 @@
     "fecha": "1947-09-23",
     "titulo": "Voto femenino",
     "resumen": "La Ley 13.010 consagra el sufragio de las mujeres.",
-    "cruces": ["eva-peron", "votantes-1951"],
+    "cruces": ["eva-peron", "votantes-1951", "censo-1947"],
     "debates": [
       "¿Conquista de décadas de lucha sufragista (Julieta Lanteri, Alicia Moreau de Justo) o concesión del peronismo?",
       "San Juan ya lo había reconocido en el ámbito provincial en 1927."
@@ -62,7 +62,7 @@
     "fecha": "1947-10",
     "titulo": "Masacre de Rincón Bomba",
     "resumen": "Gendarmería mata a cientos de pilagás en Formosa. En 2019 la justicia federal la declaró crimen de lesa humanidad.",
-    "cruces": ["voto-femenino"],
+    "cruces": ["voto-femenino", "provincializacion-1955"],
     "debates": [
       "Casi ausente de los relatos tradicionales, contrasta con el discurso de justicia social del mismo gobierno."
     ],
@@ -90,7 +90,7 @@
     "fecha": "1951-11-11",
     "titulo": "Primeras votantes nacionales",
     "resumen": "Las mujeres votan por primera vez en elecciones nacionales y son electas legisladoras.",
-    "cruces": ["voto-femenino", "eva-peron"],
+    "cruces": ["voto-femenino", "eva-peron", "provincias-chaco-lapampa"],
     "debates": [
       "El mismo año se expropia el diario La Prensa y hay presos políticos: ampliación de derechos y restricción de libertades conviven."
     ],

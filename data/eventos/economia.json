@@ -5,7 +5,7 @@
     "fecha": "1933-05-01",
     "titulo": "Pacto Roca-Runciman",
     "resumen": "Garantiza una cuota de carne argentina en el mercado británico a cambio de concesiones a capitales británicos.",
-    "cruces": ["justo-1932", "justo", "ottawa-1932"],
+    "cruces": ["justo-1932", "justo", "ottawa-1932", "vialidad-1932"],
     "debates": [
       "Lisandro de la Torre lo denunció en el Senado; en ese debate fue asesinado el senador Bordabehere (1935).",
       "¿Entreguismo o pragmatismo frente al cierre del comercio mundial tras la conferencia de Ottawa (1932)?"
@@ -34,7 +34,7 @@
     "fecha": "1940-11",
     "titulo": "Plan Pinedo",
     "resumen": "Propone impulsar la industria sin abandonar el agro. El Congreso no lo aprueba.",
-    "cruces": ["justo-1932", "ortiz-castillo", "segunda-guerra"],
+    "cruces": ["justo-1932", "ortiz-castillo", "segunda-guerra", "migraciones-internas"],
     "debates": [
       "Muchos economistas lo ven como una \"oportunidad perdida\" de industrializar con orientación exportadora."
     ],
@@ -63,7 +63,7 @@
     "fecha_fin": "1948-03-01",
     "titulo": "Independencia económica y ferrocarriles",
     "resumen": "Se declara la independencia económica, se cancela deuda externa y se compran los ferrocarriles británicos, traspasados en marzo de 1948.",
-    "cruces": ["constitucion-1949", "iapi-1946", "tercera-posicion"],
+    "cruces": ["constitucion-1949", "iapi-1946", "tercera-posicion", "censo-1947"],
     "debates": [
       "Se discute el precio pagado, el estado del material rodante y el uso de las libras bloqueadas en Londres."
     ],

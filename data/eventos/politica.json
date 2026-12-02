@@ -20,7 +20,7 @@
     "fecha": "1932-02-20",
     "titulo": "Justo y el fraude patriótico",
     "resumen": "Asume Justo tras elecciones con la fórmula radical vetada. La Concordancia gobierna con fraude electoral sistemático.",
-    "cruces": ["roca-runciman", "justo"],
+    "cruces": ["roca-runciman", "justo", "villa-desocupacion", "vialidad-1932"],
     "debates": [
       "\"Década infame\" es el nombre que le dio José Luis Torres. Otros autores hablan de \"restauración conservadora\" y destacan la modernización estatal y económica del período."
     ],
@@ -48,7 +48,7 @@
     "fecha": "1945-10-17",
     "titulo": "17 de octubre",
     "resumen": "Una movilización obrera masiva exige la liberación de Perón, detenido en la isla Martín García.",
-    "cruces": ["secretaria-trabajo", "eva-peron"],
+    "cruces": ["secretaria-trabajo", "eva-peron", "migraciones-internas"],
     "debates": [
       "¿Movilización espontánea u organizada? La CGT había convocado a huelga para el 18, pero las columnas llegaron el 17."
     ],
@@ -77,7 +77,7 @@
     "fecha": "1949-03-11",
     "titulo": "Reforma constitucional de 1949",
     "resumen": "Incorpora derechos del trabajador, la familia y la ancianidad, la función social de la propiedad y la propiedad estatal de los recursos naturales. Habilita la reelección presidencial.",
-    "cruces": ["gratuidad-universitaria", "independencia-economica"],
+    "cruces": ["gratuidad-universitaria", "independencia-economica", "provincias-chaco-lapampa"],
     "debates": [
       "Se cuestionó la validez del procedimiento de convocatoria.",
       "Fue derogada por proclama militar en 1956; el artículo 14 bis de 1957 recuperó parte de los derechos sociales."
@@ -106,7 +106,7 @@
     "fecha": "1955-09-16",
     "titulo": "Golpe de 1955",
     "resumen": "La autodenominada Revolución Libertadora derroca a Perón. Gobiernan Lonardi y después Aramburu. Siguen 18 años de proscripción del peronismo.",
-    "cruces": ["bombardeo-1955", "peron"],
+    "cruces": ["bombardeo-1955", "peron", "provincializacion-1955"],
     "debates": [
       "¿Restauración democrática o dictadura? Las dos lecturas persisten en la historiografía y en la memoria política."
     ],
