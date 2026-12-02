@@ -9,6 +9,7 @@ Vite + TypeScript, sin frameworks. `npm run dev` (local), `npm run validar` (dat
 - `data/capas.json`: capas (id, nombre, color). Orden = orden en pantalla.
 - `data/periodos.json`: bandas de fondo por capa.
 - `data/eventos/<capa>.json`: un archivo por capa. Formato completo en `CONTRIBUTING.md`.
+- `data/etiquetas.json`: lista cerrada de etiquetas. El validador falla si un evento usa otra.
 - `data/recorridos.json`: temas del selector "Recorrido" (id, nombre, etiquetas). Resalta en todas las capas los eventos con esas etiquetas; el validador exige que cada etiqueta exista.
 - `src/linea.ts` dibujo SVG y zoom · `src/ficha.ts` panel de ficha · `src/datos.ts` carga y fechas.
 

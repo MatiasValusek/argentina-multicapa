@@ -42,7 +42,18 @@ Regla de oro: **nadie marca como `revisado` un evento que cargó él mismo.** Si
 | `cruces` | sí | Ids de eventos de **otras capas** relacionados. Es lo que hace multicapa al proyecto. |
 | `debates` | recomendado | Las interpretaciones en disputa, cada una en su ítem. Atribuidas a autores o corrientes cuando se pueda. |
 | `fuentes` | para `revisado` | Al menos una. Ver criterios abajo. |
+| `etiquetas` | recomendado | Solo nombres de la lista cerrada de `data/etiquetas.json` (ver abajo). |
 | `estado` | sí | `borrador` o `revisado`. |
+
+## Etiquetas
+
+Las etiquetas marcan temas que cruzan capas (mujeres, pueblos originarios, violencia política…) y alimentan los recorridos del selector. Para que no se dispersen en variantes (`golpe de Estado` / `golpes de Estado`, `sindicatos` / `movimiento obrero`), usan una **lista cerrada**: `data/etiquetas.json`, con nombre y descripción de cada una.
+
+- Usá solo nombres de esa lista, escritos igual (mayúsculas y tildes incluidas). Si un evento usa otra, `npm run validar` falla.
+- Elegí de 1 a 4 por evento, las que lo describen de verdad, no todas las que podrían rozarlo.
+- `violencia política` va en todo hecho de violencia o persecución por motivos políticos, de cualquier signo: golpes, bombardeos, masacres, asesinatos políticos, represión.
+- ¿Falta un tema? Agregalo a `data/etiquetas.json` con su descripción en el mismo pull request, y aplicalo a todos los eventos que correspondan, no solo al nuevo. El validador avisa si una etiqueta de la lista no la usa ningún evento.
+- Los recorridos (`data/recorridos.json`) agrupan etiquetas de esa misma lista.
 
 ## Criterios editoriales
 

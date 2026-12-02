@@ -10,7 +10,7 @@
       "¿Fenómeno transitorio de la crisis o primer indicio de un déficit de vivienda urbana que el Estado no iba a resolver en las décadas siguientes?"
     ],
     "fuentes": [],
-    "etiquetas": ["urbanización", "vivienda", "crisis"],
+    "etiquetas": ["urbanización", "crisis económica"],
     "estado": "borrador"
   },
   {
@@ -25,7 +25,7 @@
       "¿Integración del territorio o refuerzo de la centralidad de Buenos Aires, hacia donde seguían convergiendo las rutas?"
     ],
     "fuentes": [],
-    "etiquetas": ["transporte", "obra pública", "rutas"],
+    "etiquetas": ["infraestructura"],
     "estado": "borrador"
   },
   {
@@ -41,7 +41,7 @@
       "¿Expulsión por la crisis del agro o atracción de la industria? Los estudios regionales muestran pesos distintos según la provincia de origen."
     ],
     "fuentes": [],
-    "etiquetas": ["migraciones", "urbanización", "conurbano"],
+    "etiquetas": ["migraciones", "urbanización", "movimiento obrero"],
     "estado": "borrador"
   },
   {
@@ -56,7 +56,7 @@
       "La reconstrucción se demoró años, entre proyectos urbanísticos en disputa y conflictos entre Nación y provincia."
     ],
     "fuentes": [],
-    "etiquetas": ["catástrofe", "urbanismo", "Cuyo"],
+    "etiquetas": ["urbanización"],
     "estado": "borrador"
   },
   {
@@ -70,7 +70,7 @@
       "Fue a la vez una herramienta de planificación del Primer Plan Quinquenal y una fuente que todavía usan los estudios sobre migración interna y urbanización."
     ],
     "fuentes": [],
-    "etiquetas": ["censo", "población", "urbanización"],
+    "etiquetas": ["urbanización", "migraciones"],
     "estado": "borrador"
   },
   {
@@ -85,7 +85,7 @@
       "Sus primeras constituciones provinciales siguieron el modelo de la de 1949 y quedaron sin efecto tras el golpe de 1955."
     ],
     "fuentes": [],
-    "etiquetas": ["provincialización", "territorios nacionales", "derechos políticos"],
+    "etiquetas": ["territorios nacionales", "derechos políticos"],
     "estado": "borrador"
   },
   {
@@ -99,7 +99,7 @@
       "Se discute el peso de la frontera con Brasil y Paraguay y de la economía yerbatera en la decisión de provincializar Misiones antes que los territorios patagónicos."
     ],
     "fuentes": [],
-    "etiquetas": ["provincialización", "territorios nacionales", "frontera"],
+    "etiquetas": ["territorios nacionales"],
     "estado": "borrador"
   },
   {
@@ -114,7 +114,7 @@
       "Para los pueblos originarios de Formosa y la Patagonia, la provincialización no revirtió el despojo de tierras de las décadas anteriores."
     ],
     "fuentes": [],
-    "etiquetas": ["provincialización", "territorios nacionales", "Patagonia", "pueblos originarios"],
+    "etiquetas": ["territorios nacionales", "pueblos originarios"],
     "estado": "borrador"
   }
 ]

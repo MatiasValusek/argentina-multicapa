@@ -53,14 +53,25 @@ for (const p of leer("periodos.json")) {
   if (!FECHA.test(p.inicio) || !FECHA.test(p.fin)) errores.push(`periodos.json → ${p.nombre}: fechas inválidas`);
 }
 
-const etiquetas = new Set(eventos.flatMap((e) => e.etiquetas ?? []));
+// Etiquetas: lista cerrada en etiquetas.json.
+const etiquetas = new Set(leer("etiquetas.json").map((t) => t.nombre));
+const usadas = new Set();
+for (const e of eventos) {
+  for (const t of e.etiquetas ?? []) {
+    usadas.add(t);
+    if (!etiquetas.has(t)) errores.push(`${e._archivo} → ${e.id}: la etiqueta "${t}" no está en etiquetas.json`);
+  }
+}
+for (const t of etiquetas) if (!usadas.has(t)) avisos.push(`etiquetas.json → "${t}": ningún evento la usa`);
+
 for (const r of leer("recorridos.json")) {
   if (!r.id || !r.nombre || !Array.isArray(r.etiquetas) || r.etiquetas.length === 0) {
     errores.push(`recorridos.json → ${r.id ?? "(sin id)"}: necesita id, nombre y al menos una etiqueta`);
     continue;
   }
   for (const t of r.etiquetas) {
-    if (!etiquetas.has(t)) errores.push(`recorridos.json → ${r.id}: ningún evento tiene la etiqueta "${t}"`);
+    if (!etiquetas.has(t)) errores.push(`recorridos.json → ${r.id}: la etiqueta "${t}" no está en etiquetas.json`);
+    else if (!usadas.has(t)) errores.push(`recorridos.json → ${r.id}: ningún evento tiene la etiqueta "${t}"`);
   }
 }
 

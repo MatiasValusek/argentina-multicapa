@@ -11,7 +11,7 @@
       "¿Entreguismo o pragmatismo frente al cierre del comercio mundial tras la conferencia de Ottawa (1932)?"
     ],
     "fuentes": [],
-    "etiquetas": ["comercio exterior", "Reino Unido", "carne"],
+    "etiquetas": ["comercio exterior", "Reino Unido", "agro"],
     "estado": "borrador"
   },
   {
@@ -25,7 +25,7 @@
       "Se lo lee como modernización técnica del Estado o como herramienta al servicio del modelo agroexportador y sus acreedores."
     ],
     "fuentes": [],
-    "etiquetas": ["moneda", "Estado"],
+    "etiquetas": ["Estado en la economía"],
     "estado": "borrador"
   },
   {
@@ -39,7 +39,7 @@
       "Muchos economistas lo ven como una \"oportunidad perdida\" de industrializar con orientación exportadora."
     ],
     "fuentes": [],
-    "etiquetas": ["industria"],
+    "etiquetas": ["industria", "Estado en la economía"],
     "estado": "borrador"
   },
   {
@@ -53,7 +53,7 @@
       "¿Motor de la redistribución o desincentivo que deprimió la producción agraria? Es uno de los debates centrales sobre la economía peronista."
     ],
     "fuentes": [],
-    "etiquetas": ["comercio exterior", "Estado", "agro"],
+    "etiquetas": ["comercio exterior", "Estado en la economía", "agro"],
     "estado": "borrador"
   },
   {
@@ -68,7 +68,7 @@
       "Se discute el precio pagado, el estado del material rodante y el uso de las libras bloqueadas en Londres."
     ],
     "fuentes": [],
-    "etiquetas": ["nacionalizaciones", "ferrocarriles", "deuda"],
+    "etiquetas": ["Estado en la economía", "infraestructura", "Reino Unido"],
     "estado": "borrador"
   },
   {
@@ -82,7 +82,7 @@
       "¿Giro ortodoxo del peronismo o adaptación coherente con su programa? Sigue en discusión."
     ],
     "fuentes": [],
-    "etiquetas": ["crisis", "ajuste"],
+    "etiquetas": ["crisis económica", "agro", "peronismo"],
     "estado": "borrador"
   }
 ]
