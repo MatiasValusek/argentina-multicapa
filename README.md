@@ -1,6 +1,6 @@
 # Argentina multicapa
 
-Línea de tiempo interactiva de la historia argentina, organizada en **capas paralelas**: política, economía, sociedad y derechos, y actores. La idea es ver cómo se cruzan los procesos, no solo cuándo pasaron las cosas.
+Línea de tiempo interactiva de la historia argentina, organizada en **capas paralelas**: mundo, política, economía, sociedad y derechos, y actores. La idea es ver cómo se cruzan los procesos, no solo cuándo pasaron las cosas.
 
 Tres principios guían el proyecto:
 
@@ -8,7 +8,7 @@ Tres principios guían el proyecto:
 2. **Sin filtros.** No elegimos una versión oficial: cada ficha muestra las *lecturas en debate* y lo que suele quedar afuera de los relatos (violencia estatal, pueblos originarios, libertades restringidas).
 3. **Profesional.** Todo lo que se publica como `revisado` tiene fuentes citadas. Lo demás se muestra como borrador.
 
-> Estado actual: prototipo del tramo 1930–1955, con 28 eventos en borrador y sin fuentes cargadas todavía.
+> Estado actual: prototipo del tramo 1930–1955, con 36 eventos en borrador y sin fuentes cargadas todavía.
 
 ## Cómo correrlo
 
@@ -28,6 +28,7 @@ data/
   capas.json            # definición de las capas (nombre, color)
   periodos.json         # bandas de fondo de cada capa (regímenes, modelos económicos)
   eventos/
+    mundo.json          # contexto internacional
     politica.json
     economia.json
     sociedad.json

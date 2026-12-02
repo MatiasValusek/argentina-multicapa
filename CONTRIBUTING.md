@@ -33,7 +33,7 @@ Regla de oro: **nadie marca como `revisado` un evento que cargó él mismo.** Si
 | Campo | Obligatorio | Qué va |
 | --- | --- | --- |
 | `id` | sí | Minúsculas, números y guiones. Único en todo el proyecto. No se cambia una vez publicado, porque rompe los enlaces. |
-| `capa` | sí | `politica`, `economia`, `sociedad` o `actores` (ver `data/capas.json`). |
+| `capa` | sí | `mundo`, `politica`, `economia`, `sociedad` o `actores` (ver `data/capas.json`). |
 | `fecha` | sí | `AAAA`, `AAAA-MM` o `AAAA-MM-DD`. Usá solo la precisión que de verdad conocés. |
 | `fecha_fin` | no | Para procesos y para actores (barras). |
 | `fila` | no | Solo en actores: fila de la barra (0, 1, …) para que no se superpongan. |
